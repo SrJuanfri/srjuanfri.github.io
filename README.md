@@ -1,5 +1,5 @@
 # Juan Francisco Ramírez Aguilera
-**Lead Game Designer & Associate Producer | Studio Operations Specialist**  
+**Game Designer & Producer | Studio Operations Specialist**  
 *Málaga, Spain • Open to Remote & Relocation*
 [🌐 Live Portfolio Web](https://srjuanfri.github.io) • [📄 Game Design CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf) • [📋 Production CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf) • [🏢 Bionic Ape](https://bionicape.com)
 ---
