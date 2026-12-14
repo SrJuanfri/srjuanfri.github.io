@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juan Francisco Ramírez Aguilera | Lead Game Designer & Product Manager</title>
-  <meta name="description" content="Official Portfolio of Juan Francisco Ramírez Aguilera. Lead Game Designer & Product Manager. Specialist in Systems, Level Design, Live-Ops, Economy, and Production.">
-  
+  <title>Juan Francisco Ramírez Aguilera — Game Designer &amp; Product Manager</title>
+  <meta name="description" content="Portfolio of Juan Francisco Ramírez Aguilera. Game Designer &amp; Product Manager specializing in Systems Design, Economy Balancing, Level Design, Live-Ops, and Production in UE5 &amp; Unity.">
+
   <!-- Prevent FOUC theme flicker -->
   <script>
     (function() {
@@ -14,390 +14,554 @@
     })();
   </script>
 
-  <!-- Tailwind CSS & Google Fonts (Inter Only) -->
+  <!-- Tailwind CSS & Google Fonts (Inter + JetBrains Mono) -->
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
   <style>
     :root, [data-theme='light'] {
-      --bg: #FAFAF9;
-      --bg-secondary: #F5F5F4;
-      --card-bg: #FFFFFF;
-      --card-border: #E7E5E4;
-      --card-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
-      --card-shadow-hover: 0 12px 24px -6px rgba(0, 0, 0, 0.08), 0 6px 12px -4px rgba(0, 0, 0, 0.04);
-      --text-primary: #1C1917;
-      --text-secondary: #57534E;
-      --text-tertiary: #A8A29E;
-      --accent: #f97316;
-      --accent-light: #FFF7ED;
-      --accent-hover: #ea580c;
-      --border: #E7E5E4;
-      --nav-bg: rgba(250, 250, 249, 0.85);
-      --nav-border: #E7E5E4;
-      --badge-bg: #F5F5F4;
-      --badge-border: #E7E5E4;
-      --badge-text: #44403C;
-      --modal-overlay: rgba(28, 25, 23, 0.55);
-      --blob-opacity: 1;
-      --grid-line: rgba(0, 0, 0, 0.03);
+      --bg: #F4EFE6;
+      --bg-subtle: #EAE3D5;
+      --card-bg: #FCFBF7;
+      --card-shadow: 0 1px 2px rgba(26, 23, 21, 0.05), 0 6px 16px -6px rgba(26, 23, 21, 0.06);
+      --border: #DED7C8;
+      --border-strong: #C6BBA5;
+      --text-primary: #1A1715;
+      --text-secondary: #544D46;
+      --text-tertiary: #7D7469;
+      --accent: #8B1E24;
+      --accent-hover: #6E151A;
+      --accent-tint: rgba(139, 30, 36, 0.08);
+      --accent-border: rgba(139, 30, 36, 0.26);
+      --gold: #9A7022;
+      --gold-tint: rgba(154, 112, 34, 0.10);
+      --gold-border: rgba(154, 112, 34, 0.36);
+      --nav-bg: rgba(244, 239, 230, 0.90);
+      --modal-overlay: rgba(26, 23, 21, 0.64);
+      --paper-vignette: radial-gradient(ellipse 85% 60% at 50% 0%, rgba(255, 253, 248, 0.65) 0%, transparent 70%), radial-gradient(ellipse 90% 70% at 50% 100%, rgba(154, 112, 34, 0.06) 0%, transparent 65%);
+      --paper-grain-opacity: 0.085;
+      --paper-grain-blend: multiply;
+      --paper-cloud-opacity: 0.045;
     }
 
     [data-theme='dark'] {
-      --bg: #0C0A09;
-      --bg-secondary: #1C1917;
-      --card-bg: #1C1917;
-      --card-border: #292524;
-      --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
-      --card-shadow-hover: 0 12px 24px -6px rgba(0, 0, 0, 0.5), 0 6px 12px -4px rgba(0, 0, 0, 0.3);
-      --text-primary: #FAFAF9;
-      --text-secondary: #A8A29E;
-      --text-tertiary: #78716C;
-      --accent: #f97316;
-      --accent-light: #431407;
-      --accent-hover: #fb923c;
-      --border: #292524;
-      --nav-bg: rgba(12, 10, 9, 0.85);
-      --nav-border: #292524;
-      --badge-bg: #292524;
-      --badge-border: #383432;
-      --badge-text: #D6D3D1;
-      --modal-overlay: rgba(0, 0, 0, 0.78);
-      --blob-opacity: 0.4;
-      --grid-line: rgba(255, 255, 255, 0.03);
+      --bg: #131110;
+      --bg-subtle: #1B1816;
+      --card-bg: #181514;
+      --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 8px 20px -8px rgba(0, 0, 0, 0.45);
+      --border: #2D2724;
+      --border-strong: #473D35;
+      --text-primary: #F4F0E8;
+      --text-secondary: #B0A79B;
+      --text-tertiary: #7D7469;
+      --accent: #C93B42;
+      --accent-hover: #DF5259;
+      --accent-tint: rgba(201, 59, 66, 0.14);
+      --accent-border: rgba(201, 59, 66, 0.36);
+      --gold: #D4AF5A;
+      --gold-tint: rgba(212, 175, 90, 0.12);
+      --gold-border: rgba(212, 175, 90, 0.34);
+      --nav-bg: rgba(19, 17, 16, 0.90);
+      --modal-overlay: rgba(0, 0, 0, 0.80);
+      --paper-vignette: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(212, 175, 90, 0.04) 0%, transparent 70%), radial-gradient(ellipse 90% 65% at 50% 100%, rgba(139, 30, 36, 0.05) 0%, transparent 70%);
+      --paper-grain-opacity: 0.07;
+      --paper-grain-blend: soft-light;
+      --paper-cloud-opacity: 0.035;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg);
+      background-image: var(--paper-vignette);
+      background-attachment: fixed;
       color: var(--text-primary);
-      transition: background-color 0.25s ease, color 0.25s ease;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .theme-card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--card-border);
-      box-shadow: var(--card-shadow);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+    /* Fine cotton paper grain + organic pressed-paper tooth (zero grid lines) */
+    .paper-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 35;
+      opacity: var(--paper-grain-opacity);
+      mix-blend-mode: var(--paper-grain-blend);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 260px 260px;
     }
 
-    .theme-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--card-shadow-hover);
+    .paper-fibers {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 34;
+      opacity: var(--paper-cloud-opacity);
+      mix-blend-mode: var(--paper-grain-blend);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.032' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 520px 520px;
     }
 
-    .theme-btn-secondary {
+    .imperial-rule {
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--gold) 50%, var(--accent) 100%);
+    }
+
+    .font-mono-meta {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .work-card {
       background-color: var(--card-bg);
       border: 1px solid var(--border);
-      color: var(--text-primary);
       box-shadow: var(--card-shadow);
-      transition: all 0.2s ease;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
     }
 
-    .theme-btn-secondary:hover {
-      background-color: var(--bg-secondary);
-      border-color: var(--accent);
-      color: var(--accent);
+    .work-card:hover {
+      border-color: var(--gold-border);
     }
 
-    .btn-breakdown {
-      background-color: var(--accent-light);
-      color: var(--accent);
-      border: 1px solid rgba(249, 115, 22, 0.35);
-      font-weight: 700;
-      transition: all 0.2s ease;
-    }
-
-    .btn-breakdown:hover {
+    .btn-primary {
       background-color: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.25);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+      transition: background-color 0.16s ease, border-color 0.16s ease;
     }
 
-    .grid-pattern {
-      background-size: 36px 36px;
-      background-image: 
-        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--gold);
     }
 
-    .store-badge {
+    .btn-outline {
+      background-color: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--accent);
+    }
+
+    .tag-muted {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-family: 'Inter', -apple-system, sans-serif;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
-      font-weight: 600;
-      background-color: var(--badge-bg);
-      color: var(--badge-text);
-      border: 1px solid var(--badge-border);
-      transition: all 0.2s ease;
+      color: var(--text-secondary);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
     }
 
-    .store-badge:hover {
-      background-color: var(--card-border);
-      color: var(--text-primary);
-      border-color: var(--accent);
+    .tag-accent {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--accent);
+      background-color: var(--accent-tint);
+      border: 1px solid var(--accent-border);
     }
 
-    /* Badges */
-    .badge-red {
-      background-color: #FEE2E2;
-      color: #B91C1C;
-      border: 1px solid #FECACA;
-    }
-    [data-theme='dark'] .badge-red {
-      background-color: rgba(239, 68, 68, 0.15);
-      color: #FCA5A5;
-      border-color: rgba(239, 68, 68, 0.3);
-    }
-
-    .badge-sky {
-      background-color: #E0F2FE;
-      color: #0369A1;
-      border: 1px solid #BAE6FD;
-    }
-    [data-theme='dark'] .badge-sky {
-      background-color: rgba(14, 165, 233, 0.15);
-      color: #7DD3FC;
-      border-color: rgba(14, 165, 233, 0.3);
+    .tag-gold {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--gold);
+      background-color: var(--gold-tint);
+      border: 1px solid var(--gold-border);
     }
 
-    .badge-purple {
-      background-color: #F3E8FF;
-      color: #7E22CE;
-      border: 1px solid #E9D5FF;
-    }
-    [data-theme='dark'] .badge-purple {
-      background-color: rgba(168, 85, 247, 0.15);
-      color: #D8B4FE;
-      border-color: rgba(168, 85, 247, 0.3);
+    .subtle-link {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+      transition: color 0.15s ease;
     }
 
-    .badge-pink {
-      background-color: #FCE7F3;
-      color: #BE185D;
-      border: 1px solid #FBCFE8;
-    }
-    [data-theme='dark'] .badge-pink {
-      background-color: rgba(236, 72, 153, 0.15);
-      color: #F472B6;
-      border-color: rgba(236, 72, 153, 0.3);
-    }
-
-    .badge-amber {
-      background-color: #FEF3C7;
-      color: #B45309;
-      border: 1px solid #FDE68A;
-    }
-    [data-theme='dark'] .badge-amber {
-      background-color: rgba(245, 158, 11, 0.15);
-      color: #FCD34D;
-      border-color: rgba(245, 158, 11, 0.3);
-    }
-
-    .badge-emerald {
-      background-color: #D1FAE5;
-      color: #047857;
-      border: 1px solid #A7F3D0;
-    }
-    [data-theme='dark'] .badge-emerald {
-      background-color: rgba(16, 185, 129, 0.15);
-      color: #6EE7B7;
-      border-color: rgba(16, 185, 129, 0.3);
-    }
-
-    .badge-grant {
-      background-color: #FEF9C3;
-      color: #854D0E;
-      border: 1px solid #FEF08A;
-    }
-    [data-theme='dark'] .badge-grant {
-      background-color: rgba(161, 98, 7, 0.25);
-      color: #FDE047;
-      border-color: rgba(234, 179, 8, 0.3);
-    }
-
-    .badge-frosted {
-      background-color: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      color: #44403C;
-      border: 1px solid rgba(0, 0, 0, 0.08);
-    }
-    [data-theme='dark'] .badge-frosted {
-      background-color: rgba(28, 25, 23, 0.85);
-      color: #D6D3D1;
-      border-color: rgba(255, 255, 255, 0.12);
+    .subtle-link:hover {
+      color: var(--accent);
     }
   </style>
 </head>
-<body class="min-h-screen relative overflow-x-hidden selection:bg-orange-500 selection:text-white">
+<body class="min-h-screen overflow-x-hidden selection:bg-[#8B1E24] selection:text-white">
 
-  <!-- ================= CIRCULAR GRADIENT BLOBS ================= -->
-  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" style="opacity: var(--blob-opacity); transition: opacity 0.3s ease;">
-    <!-- Top-left area: large coral/salmon blob -->
-    <div class="absolute -top-32 -left-32 w-[550px] h-[550px] rounded-full blur-[100px] pointer-events-none" style="background: radial-gradient(circle, rgba(255, 127, 102, 0.22) 0%, rgba(255, 127, 102, 0.05) 60%, transparent 75%);"></div>
-    <!-- Top-right area: soft blue blob -->
-    <div class="absolute top-12 -right-32 w-[550px] h-[550px] rounded-full blur-[110px] pointer-events-none" style="background: radial-gradient(circle, rgba(96, 165, 250, 0.20) 0%, rgba(96, 165, 250, 0.04) 60%, transparent 75%);"></div>
-    <!-- Middle-left: lavender/violet blob -->
-    <div class="absolute top-[38%] -left-40 w-[600px] h-[600px] rounded-full blur-[120px] pointer-events-none" style="background: radial-gradient(circle, rgba(167, 139, 250, 0.18) 0%, rgba(167, 139, 250, 0.03) 60%, transparent 75%);"></div>
-    <!-- Center: very subtle warm amber blob -->
-    <div class="absolute top-[42%] left-[30%] w-[500px] h-[500px] rounded-full blur-[130px] pointer-events-none" style="background: radial-gradient(circle, rgba(251, 191, 36, 0.14) 0%, rgba(251, 191, 36, 0.02) 60%, transparent 75%);"></div>
-    <!-- Bottom-right: mint/emerald blob -->
-    <div class="absolute -bottom-24 -right-24 w-[550px] h-[550px] rounded-full blur-[110px] pointer-events-none" style="background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, rgba(52, 211, 153, 0.03) 60%, transparent 75%);"></div>
-  </div>
+  <!-- Organic Paper Texture Layers (Grain + Pressed Fibers, Zero Grid) -->
+  <div class="paper-fibers" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
 
-  <!-- Background Paper Grid Ambience -->
-  <div class="fixed inset-0 grid-pattern pointer-events-none z-0"></div>
+  <!-- Top Imperial Accent Rule -->
+  <div class="imperial-rule w-full relative z-40"></div>
 
   <!-- ================= NAVBAR ================= -->
-  <header class="sticky top-0 z-40 backdrop-blur-md transition-colors" style="background-color: var(--nav-bg); border-bottom: 1px solid var(--nav-border);">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-9 h-9 rounded-xl overflow-hidden border border-orange-500/40 group-hover:border-orange-500 transition-colors flex-shrink-0 bg-stone-100 dark:bg-stone-900 shadow-sm">
-          <img src="assets/img/profile/IMG_20260421_145154208_avatar.jpg" alt="Juan Francisco Ramírez Aguilera" class="w-full h-full object-cover">
-        </div>
-        <div class="flex flex-col">
-          <span class="font-extrabold text-sm tracking-tight text-[var(--text-primary)] group-hover:text-orange-500 transition-colors">
-            Juan Francisco Ramírez Aguilera
-          </span>
-          <span class="text-[10px] font-semibold text-[var(--text-tertiary)] uppercase tracking-wider">
-            Lead Game Designer & Product Manager
-          </span>
-        </div>
+  <header class="sticky top-0 z-40 backdrop-blur-md border-b border-[var(--border)]" style="background-color: var(--nav-bg);">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-bold text-sm tracking-tight text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors truncate">
+        Juan Francisco Ramírez
       </a>
 
-      <!-- Navigation Links -->
-        <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-[var(--text-secondary)]">
-        <a href="#projects" class="hover:text-orange-500 transition-colors">Commercial Games</a>
-        <a href="#research" class="hover:text-orange-500 transition-colors">Academic Theses &amp; Systems</a>
-        <a href="#experience" class="hover:text-orange-500 transition-colors">Experience</a>
-        <a href="#skills" class="hover:text-orange-500 transition-colors">Disciplines &amp; Tech</a>
-        <a href="#about" class="hover:text-orange-500 transition-colors">About &amp; Resume</a>
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-[var(--text-secondary)]">
+        <a href="#work" class="hover:text-[var(--text-primary)] transition-colors">Work</a>
+        <a href="#experience" class="hover:text-[var(--text-primary)] transition-colors">Experience</a>
+        <a href="#research" class="hover:text-[var(--text-primary)] transition-colors">Research</a>
+        <a href="#capabilities" class="hover:text-[var(--text-primary)] transition-colors">Capabilities</a>
+        <a href="#contact" class="hover:text-[var(--text-primary)] transition-colors">Contact</a>
       </nav>
 
-      <!-- Theme Toggle & CTA Buttons -->
-      <div class="flex items-center gap-2.5">
-        <!-- Sun/Moon Theme Toggle -->
-        <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark theme" title="Toggle theme" class="w-9 h-9 rounded-xl flex items-center justify-center border border-[var(--border)] bg-[var(--card-bg)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-orange-500/50 transition-all shadow-sm">
-          <!-- Sun icon (shown in dark mode) -->
-          <svg id="theme-icon-sun" class="w-4 h-4 hidden text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <!-- Actions + Mobile Toggle -->
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle light/dark theme" title="Toggle theme" class="w-8 h-8 rounded-md flex items-center justify-center border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors">
+          <svg id="theme-icon-sun" class="w-4 h-4 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
           </svg>
-          <!-- Moon icon (shown in light mode) -->
-          <svg id="theme-icon-moon" class="w-4 h-4 text-stone-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <svg id="theme-icon-moon" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
           </svg>
         </button>
 
-        <a href="mailto:juanfran.ragui@gmail.com" class="hidden sm:inline-flex px-3.5 py-1.5 rounded-xl theme-btn-secondary text-xs font-semibold">
-          Get in Touch
+        <a href="#contact" class="hidden sm:inline-flex px-3.5 py-1.5 rounded-md btn-primary text-xs font-semibold">
+          Get in touch
         </a>
-        <a href="#contact" class="px-3.5 py-1.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold transition-all shadow-sm hover:shadow-md">
-          Contact Me
-        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden w-8 h-8 rounded-md flex items-center justify-center border border-[var(--border)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]">
+          <svg id="menu-icon-open" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-4 h-4 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[var(--border)] bg-[var(--bg)]">
+      <div class="max-w-5xl mx-auto px-6 py-4 flex flex-col gap-3 text-sm font-medium text-[var(--text-secondary)]">
+        <a href="#work" onclick="closeMobileMenu()" class="py-1 hover:text-[var(--text-primary)]">Selected Work</a>
+        <a href="#experience" onclick="closeMobileMenu()" class="py-1 hover:text-[var(--text-primary)]">Studio Experience</a>
+        <a href="#research" onclick="closeMobileMenu()" class="py-1 hover:text-[var(--text-primary)]">Research &amp; Prototypes</a>
+        <a href="#capabilities" onclick="closeMobileMenu()" class="py-1 hover:text-[var(--text-primary)]">Capabilities</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="py-1 hover:text-[var(--text-primary)]">Contact &amp; Resumes</a>
+        <div class="pt-2 border-t border-[var(--border)] flex flex-wrap gap-3 text-xs">
+          <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf" target="_blank" download class="font-semibold text-[var(--accent)]">Design CV ↓</a>
+          <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf" target="_blank" download class="font-semibold text-[var(--accent)]">Production CV ↓</a>
+          <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="font-semibold text-[var(--text-primary)]">LinkedIn ↗</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- ================= HERO SECTION ================= -->
-  <section class="relative z-10 pt-12 pb-16 md:pt-20 md:pb-24 max-w-6xl mx-auto px-6">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-      
-      <!-- Left Column: Content & Pitch (7 cols) -->
-      <div class="lg:col-span-7 xl:col-span-8">
-        <!-- Status Pill -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--card-bg)] border border-[var(--border)] text-xs font-medium text-[var(--text-secondary)] mb-6 shadow-sm">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span>Lead Game Designer &amp; Product Manager • Málaga, Spain (Open to Remote &amp; Relocation)</span>
+  <!-- ================= HERO ================= -->
+  <section class="pt-12 pb-14 md:pt-16 md:pb-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
+
+        <!-- Left: Human Introduction & Clear Actions -->
+        <div class="md:col-span-8">
+          <p class="font-mono-meta text-xs text-[var(--text-tertiary)] mb-3">
+            Málaga, Spain · Open to Remote &amp; Relocation · English (C1) &amp; Spanish
+          </p>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[var(--text-primary)] leading-[1.08] mb-5">
+            Juan Francisco Ramírez Aguilera
+          </h1>
+
+          <p class="text-base sm:text-lg font-medium text-[var(--text-primary)] leading-snug mb-3">
+            Game Designer &amp; Product Manager working across systems design, live-ops economies, and Unreal Engine / Unity production.
+          </p>
+
+          <p class="text-sm sm:text-[15px] text-[var(--text-secondary)] leading-relaxed max-w-2xl mb-7">
+            Over the past 2.5+ years at Bionic Ape Studios and Tree Games Studios, I have shipped commercial PC/Console releases on Steam and Epic Games Store, authored +200-page RTS system specifications, and delivered NDA-protected B2B Defense simulations.
+          </p>
+
+          <!-- Primary Flow + Grouped Resumes -->
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#work" class="px-4 py-2.5 rounded-md btn-primary text-xs font-semibold inline-flex items-center gap-1.5">
+              <span>View Selected Work</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <div class="inline-flex items-center rounded-md border border-[var(--border-strong)] overflow-hidden text-xs font-semibold">
+              <span class="px-2.5 py-2 font-mono-meta text-[11px] text-[var(--text-tertiary)] bg-[var(--bg-subtle)] border-r border-[var(--border)]">
+                CV (PDF)
+              </span>
+              <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf" target="_blank" download class="px-3 py-2 text-[var(--text-primary)] hover:text-[var(--accent)] hover:bg-[var(--bg-subtle)] transition-colors border-r border-[var(--border)]">
+                Game Design ↓
+              </a>
+              <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf" target="_blank" download class="px-3 py-2 text-[var(--text-primary)] hover:text-[var(--accent)] hover:bg-[var(--bg-subtle)] transition-colors">
+                Production ↓
+              </a>
+            </div>
+
+            <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-md btn-outline text-xs font-semibold inline-flex items-center gap-1.5">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
 
-        <!-- Main Headline -->
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[var(--text-primary)] leading-[1.08] mb-6">
-          Designing gameplay systems, player retention & <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600">interactive worlds.</span>
-        </h1>
-
-        <p class="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed font-normal mb-8">
-          Lead Game Designer & Product Manager specializing in <strong class="text-[var(--text-primary)] font-semibold">System Design</strong>, <strong class="text-[var(--text-primary)] font-semibold">Level Pacing</strong>, and <strong class="text-[var(--text-primary)] font-semibold">Live-Ops</strong> across <strong class="text-[var(--text-primary)] font-semibold">Unreal Engine 5</strong> and <strong class="text-[var(--text-primary)] font-semibold">Unity</strong>. Proven track record directing commercial releases on Steam and Epic Games Store, structuring confidential Defense simulations, and designing award-winning narrative & cognitive game mechanics.
-        </p>
-
-        <!-- Key Tech Chips -->
-        <div class="flex flex-wrap gap-2 mb-8 text-xs font-medium">
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">🎮 System Design</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">📐 Level Design & Greybox</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">🔄 Live-Ops & Retention</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">📊 Product Management</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">⚡ Unreal Engine 5 (BP)</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">🕹️ Unity</span>
-          <span class="px-3 py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] text-[var(--text-secondary)] shadow-sm">🚀 Steamworks & EGS</span>
-        </div>
-
-        <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center gap-3">
-          <a href="#projects" class="px-5 py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold text-xs transition-all shadow-md hover:shadow-lg flex items-center gap-1.5">
-            <span>Explore Games &amp; Projects</span>
-            <span>↓</span>
-          </a>
-          <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf" target="_blank" download class="px-4 py-2.5 rounded-xl theme-btn-secondary font-semibold text-xs flex items-center gap-1.5">
-            <span>📄 Download Game Design CV</span>
-          </a>
-          <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf" target="_blank" download class="px-4 py-2.5 rounded-xl theme-btn-secondary font-semibold text-xs flex items-center gap-1.5">
-            <span>📋 Download Production CV</span>
-          </a>
-          <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl theme-btn-secondary font-semibold text-xs flex items-center gap-1.5">
-            <span>💼 LinkedIn</span>
-            <span>↗</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Right Column: Profile Card & Studio Badge (5 cols) -->
-      <div class="lg:col-span-5 xl:col-span-4 flex flex-col items-center">
-        <div class="relative w-full max-w-sm group">
-          <!-- Ambient Soft Colored Backdrop (watercolor style, soft colored shadow, not orange glow) -->
-          <div class="absolute -inset-2 bg-gradient-to-tr from-orange-200/40 via-amber-200/30 to-blue-200/30 dark:from-orange-950/20 dark:via-amber-950/20 dark:to-blue-950/20 rounded-3xl blur-xl opacity-80 group-hover:opacity-100 transition duration-700 pointer-events-none"></div>
-
-          <!-- Main Portrait Card -->
-          <div class="relative rounded-2xl theme-card overflow-hidden">
-            <!-- Image Container with optimized cropping for portrait -->
-            <div class="relative aspect-[4/5] w-full overflow-hidden bg-stone-100 dark:bg-stone-900">
-              <img 
-                src="assets/img/profile/IMG_20260421_145154208_avatar.jpg" 
-                alt="Juan Francisco Ramírez Aguilera" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-95 contrast-105"
+        <!-- Right: Clean Portrait (No boxed data clutter) -->
+        <div class="md:col-span-4 flex flex-col items-start md:items-end">
+          <div class="w-full max-w-[260px]">
+            <div class="aspect-square w-full rounded-xl overflow-hidden border border-[var(--border)] bg-[var(--bg-subtle)]">
+              <img
+                src="assets/img/profile/IMG_20260421_145154208_avatar.jpg"
+                alt="Juan Francisco Ramírez Aguilera"
+                class="w-full h-full object-cover object-top"
               />
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
-              
-              <!-- Floating Location Tag on top right -->
-              <div class="absolute top-3 right-3 px-2.5 py-1 rounded-lg badge-frosted text-[10px] font-semibold flex items-center gap-1.5 shadow-sm">
-                <span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
-                <span>Málaga, Spain</span>
-              </div>
             </div>
+            <p class="font-mono-meta text-[11px] text-[var(--text-tertiary)] mt-3 leading-relaxed">
+              MSc &amp; BSc in Game Design (UEM) · UE5 &amp; Unity · PC, Consoles &amp; B2B
+            </p>
+          </div>
+        </div>
 
-            <!-- Profile Info Footer -->
-            <div class="p-4" style="background-color: var(--card-bg); border-top: 1px solid var(--card-border);">
-              <div class="flex items-center justify-between">
-                <div>
-                  <h3 class="font-extrabold text-[var(--text-primary)] text-sm">Juan Francisco Ramírez</h3>
-                  <p class="text-xs font-medium text-orange-600 dark:text-orange-400">Lead Game Designer & Product Manager</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SELECTED COMMERCIAL WORK (FIRST VISUAL IMPACT) ================= -->
+  <section id="work" class="py-14 md:py-16 border-t border-[var(--border)]">
+    <div class="max-w-5xl mx-auto px-6">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-10">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
+            Selected Commercial &amp; B2B Work
+          </h2>
+          <p class="text-sm text-[var(--text-secondary)] mt-1">
+            Click any project to read the full breakdown of role, design decisions, and production scope.
+          </p>
+        </div>
+        <span class="font-mono-meta text-xs text-[var(--text-tertiary)]">2023 – 2026</span>
+      </div>
+
+      <!-- FLAGSHIP PAIR (2 Columns, Uncropped 460:215 Steam Capsules) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-8">
+
+        <!-- FLAGSHIP 1: THE PRISON -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <button type="button" onclick="openModal('modal-prison')" class="block w-full text-left focus:outline-none">
+              <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+                <img src="assets/img/games/the-prison.jpg" alt="The Prison Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <div class="p-6 pb-4">
+                <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                  <span class="tag-accent">Live-Ops &amp; Product</span>
+                  <span class="tag-muted">MMORPG · Released 2024</span>
                 </div>
-                <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-md badge-emerald text-[10px] font-bold shadow-sm">
-                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <span>Available</span>
+                <h3 class="text-xl font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                  The Prison
+                </h3>
+                <p class="text-xs font-semibold text-[var(--text-tertiary)] mt-0.5 mb-3">
+                  Lead Game Designer &amp; Product Manager · Bionic Ape Studios
+                </p>
+                <p class="text-[13.5px] text-[var(--text-secondary)] leading-relaxed">
+                  Directed post-launch retention architecture, contraband market rebalancing, and multi-platform Steamworks &amp; Epic Games Store live updates across Windows, Steam Deck, Linux, and macOS.
+                </p>
+                <p class="font-mono-meta text-xs text-[var(--text-primary)] mt-3.5 pt-3 border-t border-[var(--border)]">
+                  Outcome: +22% 30-day player retention (D30) after loop &amp; economy overhaul.
+                </p>
+              </div>
+            </button>
+          </div>
+          <div class="px-6 py-3.5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-prison')" class="text-xs font-bold text-[var(--accent)] hover:underline">
+              Read Case Study →
+            </button>
+            <div class="flex items-center gap-3.5">
+              <a href="https://store.steampowered.com/app/1889920/The_Prison/" target="_blank" class="subtle-link">Steam ↗</a>
+              <a href="https://store.epicgames.com/es-ES/p/the-prison-f6cb95" target="_blank" class="subtle-link">Epic ↗</a>
+              <a href="https://bionicape.com/the-prison/" target="_blank" class="subtle-link">Studio ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- FLAGSHIP 2: DENBORA -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <button type="button" onclick="openModal('modal-denbora')" class="block w-full text-left focus:outline-none">
+              <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+                <img src="assets/img/games/denbora.jpg" alt="Denbora Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <div class="p-6 pb-4">
+                <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                  <span class="tag-gold">Madrid Grant 2023</span>
+                  <span class="tag-muted">3D Puzzle · Unreal Engine</span>
                 </div>
+                <h3 class="text-xl font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                  Denbora
+                </h3>
+                <p class="text-xs font-semibold text-[var(--text-tertiary)] mt-0.5 mb-3">
+                  Level Designer &amp; Narrative Lead · Bionic Ape Studios
+                </p>
+                <p class="text-[13.5px] text-[var(--text-secondary)] leading-relaxed">
+                  Designed temporal causality chambers where present actions reshape future geometry, teaching mechanics through whitebox sightlines and lighting without intrusive tutorial pop-ups.
+                </p>
+                <p class="font-mono-meta text-xs text-[var(--text-primary)] mt-3.5 pt-3 border-t border-[var(--border)]">
+                  Outcome: &gt;90% unassisted opening completion &amp; regional public funding.
+                </p>
               </div>
+            </button>
+          </div>
+          <div class="px-6 py-3.5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-denbora')" class="text-xs font-bold text-[var(--accent)] hover:underline">
+              Read Case Study →
+            </button>
+            <div class="flex items-center gap-3.5">
+              <a href="https://store.steampowered.com/app/2325840/Denbora/" target="_blank" class="subtle-link">Steam ↗</a>
+              <a href="https://store.epicgames.com/p/denbora-8a0fc3" target="_blank" class="subtle-link">Epic ↗</a>
+              <a href="https://bionicape.com/denbora/" target="_blank" class="subtle-link">Studio ↗</a>
             </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- SECONDARY COMMERCIAL TITLES (3 Columns, Scannable) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+
+        <!-- OBLIVIO -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <button type="button" onclick="openModal('modal-oblivio')" class="block w-full text-left focus:outline-none">
+              <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+                <img src="assets/img/games/oblivio.jpg" alt="Oblivio Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <div class="px-5 pt-5">
+                <div class="flex flex-wrap gap-1.5 mb-2">
+                  <span class="tag-gold">Madrid Grant 2023</span>
+                  <span class="tag-muted">Narrative</span>
+                </div>
+                <h3 class="text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">Oblivio</h3>
+                <p class="text-xs text-[var(--text-tertiary)] mt-0.5 mb-2.5">Lead Designer &amp; Narrative Architect</p>
+              </div>
+            </button>
+            <p class="px-5 pb-5 text-[13px] text-[var(--text-secondary)] leading-relaxed">
+              Commercial evolution of my 2023 thesis (<a href="#memorias-card" class="underline hover:text-[var(--accent)]">Memorias</a>), introducing a Dual State Mechanic (Congruent vs. Altered) to express Alzheimer's through cognitive puzzles.
+            </p>
+          </div>
+          <div class="px-5 py-3 border-t border-[var(--border)] flex items-center justify-between gap-2 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-oblivio')" class="text-xs font-bold text-[var(--accent)] hover:underline">Case Study →</button>
+            <div class="flex items-center gap-3">
+              <a href="https://store.steampowered.com/app/2211340/Oblivio/" target="_blank" class="subtle-link">Steam ↗</a>
+              <a href="https://bionicape.com/oblivio/" target="_blank" class="subtle-link">Studio ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- BION CLASH -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <button type="button" onclick="openModal('modal-bion')" class="block w-full text-left focus:outline-none">
+            <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+              <img src="assets/img/games/bion-clash.jpg" alt="Bion Clash Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+            </div>
+            <div class="p-5">
+              <div class="flex flex-wrap gap-1.5 mb-2">
+                <span class="tag-muted">Party Royale</span>
+                <span class="tag-muted">Cross-Play F2P</span>
+              </div>
+              <h3 class="text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">Bion Clash</h3>
+              <p class="text-xs text-[var(--text-tertiary)] mt-0.5 mb-2.5">Core Systems &amp; Minigame Designer</p>
+              <p class="text-[13px] text-[var(--text-secondary)] leading-relaxed">
+                Modular rulesets for procedural multiplayer minigames paired with an ethical, cosmetic-only F2P battle pass designed for PC, Consoles, and Mobile.
+              </p>
+            </div>
+          </button>
+          <div class="px-5 py-3 border-t border-[var(--border)] flex items-center justify-between gap-2 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-bion')" class="text-xs font-bold text-[var(--accent)] hover:underline">Case Study →</button>
+            <div class="flex items-center gap-3">
+              <a href="https://store.steampowered.com/app/2757510/Bion_Clash/" target="_blank" class="subtle-link">Steam ↗</a>
+              <a href="https://store.epicgames.com/es-ES/p/bion-clash-276838" target="_blank" class="subtle-link">Epic ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- GUNPOWDER AND BLOOD -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <button type="button" onclick="openModal('modal-tercios')" class="block w-full text-left focus:outline-none">
+            <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+              <img src="assets/img/games/tercios.jpg" alt="Gunpowder and Blood Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+            </div>
+            <div class="p-5">
+              <div class="flex flex-wrap gap-1.5 mb-2">
+                <span class="tag-muted">Historical RTS</span>
+                <span class="tag-muted">Tree Games · 2023</span>
+              </div>
+              <h3 class="text-lg font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">Gunpowder and Blood</h3>
+              <p class="text-xs text-[var(--text-tertiary)] mt-0.5 mb-2.5">Systems, UI/UX &amp; Combat · <em>formerly Tercios</em></p>
+              <p class="text-[13px] text-[var(--text-secondary)] leading-relaxed">
+                Authored +200 pages of modular systems documentation (including the 95-page core GDD), army/weather economy balance, management UI mockups, and Campaign 1 pacing.
+              </p>
+            </div>
+          </button>
+          <div class="px-5 py-3 border-t border-[var(--border)] flex items-center justify-between gap-2 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-tercios')" class="text-xs font-bold text-[var(--accent)] hover:underline">Case Study →</button>
+            <div class="flex items-center gap-3">
+              <a href="https://store.steampowered.com/app/2497950/Gunpowder_and_Blood/" target="_blank" class="subtle-link">Steam ↗</a>
+              <a href="https://store.epicgames.com/p/tercios-honor-and-glory-801191" target="_blank" class="subtle-link">Epic ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- B2B & NDA SIMULATIONS BAND (Distinct Editorial Surface, Not a Game Card) -->
+      <div class="rounded-xl p-6 sm:p-8 border border-[var(--border)]" style="background-color: var(--bg-subtle);">
+        <div class="flex flex-col md:flex-row md:items-start justify-between gap-4 pb-6 border-b border-[var(--border)]">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="tag-accent">B2B · Serious Games</span>
+              <span class="tag-muted">Strict NDA</span>
+              <span class="tag-muted">Unreal Engine</span>
+            </div>
+            <h3 class="text-xl font-bold text-[var(--text-primary)]">
+              Defense Simulations &amp; Academic A.I. Integration
+            </h3>
+            <p class="text-xs font-medium text-[var(--text-secondary)] mt-1">
+              Simulation Systems &amp; Scenario Lead · Client-Facing Delivery at Bionic Ape Studios
+            </p>
+          </div>
+          <div class="flex items-center gap-4 flex-shrink-0 pt-1">
+            <button type="button" onclick="openModal('modal-defense')" class="text-xs font-bold text-[var(--accent)] hover:underline">
+              Read Overview →
+            </button>
+            <a href="https://bionicape.com/about/" target="_blank" class="subtle-link">Bionic Ape ↗</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 text-[13px] text-[var(--text-secondary)] leading-relaxed">
+          <div>
+            <h4 class="text-xs font-bold text-[var(--text-primary)] mb-1">Tactical Scenario Logic</h4>
+            <p>Converted operational doctrine into deterministic multi-agent behavior trees and mission pass/fail evaluation networks.</p>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-[var(--text-primary)] mb-1">University A.I. Bridge</h4>
+            <p>Standardized communication specs connecting academic machine learning models with real-time 3D Unreal Engine clients.</p>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-[var(--text-primary)] mb-1">Institutional Delivery</h4>
+            <p>Managed stakeholder requirements and contract milestones under NDA compliance with a 100% on-time delivery record.</p>
           </div>
         </div>
       </div>
@@ -405,833 +569,330 @@
     </div>
   </section>
 
-  <!-- ================= GAMES & PROJECTS SHOWCASE ================= -->
-  <section id="projects" class="relative z-10 py-16 md:py-20 border-t border-[var(--border)]">
-    <div class="max-w-6xl mx-auto px-6">
-      
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="text-xs uppercase tracking-widest text-orange-600 dark:text-orange-400 font-bold">
-            Shipped & Active Pipeline
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-black text-[var(--text-primary)] tracking-tight mt-1">
-            Featured Games & Case Studies
-          </h2>
-        </div>
-        <p class="text-xs text-[var(--text-secondary)] max-w-sm font-normal leading-relaxed">
-          Commercial titles developed across PC, Consoles and digital storefronts with verified production metrics.
+  <!-- ================= STUDIO EXPERIENCE (OPEN EDITORIAL TIMELINE, NO BOXED CARDS) ================= -->
+  <section id="experience" class="py-14 md:py-16 border-t border-[var(--border)]">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
+          Studio Experience
+        </h2>
+        <p class="text-sm text-[var(--text-secondary)] mt-1">
+          Hands-on progression from RTS systems internship to multi-product design leadership and product management.
         </p>
       </div>
 
-      <!-- PROJECTS GRID (6 COMPLETE TILES) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="divide-y divide-[var(--border)] border-t border-b border-[var(--border)]">
 
-        <!-- ================= CARD 1: THE PRISON ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/the-prison.jpg" alt="The Prison Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-red px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  MMORPG • Live-Ops
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[11px] font-medium shadow-sm">
-                  Released 2024
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                The Prison
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: Lead Game Designer & Product Manager
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-orange-500/60 pl-3 mb-4 leading-relaxed">
-                "A modern reimagining of the classic late 90's prison game. Navigate a living penitentiary, strategize daily routines, form inmate alliances, or escape."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Retention Loops:</strong> Redesigned daily event cadence and reward progression, reducing player churn.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Economy Balancing:</strong> Rebalanced resource sinks, contraband trades, and in-game market items.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Platforms:</strong> Windows, Steam Deck, Linux & MacOS.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://store.steampowered.com/app/1889920/The_Prison/" target="_blank" class="store-badge">
-                <span>🎮 Steam Store</span>
-              </a>
-              <a href="https://store.epicgames.com/es-ES/p/the-prison-f6cb95" target="_blank" class="store-badge">
-                <span>⚡ Epic Games</span>
-              </a>
-              <a href="https://bionicape.com/the-prison/" target="_blank" class="store-badge">
-                <span>🌐 Studio Page</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-prison')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= CARD 2: DENBORA ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/denbora.jpg" alt="Denbora Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-sky px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  3D Puzzle Adventure
-                </span>
-                <span class="badge-grant px-2 py-0.5 rounded text-[10px] font-bold shadow-sm">
-                  🏆 Madrid Grant 2023
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Denbora
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: Level Designer & Narrative Lead
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-sky-500/60 pl-3 mb-4 leading-relaxed">
-                "Break the laws of entropy and jump between present and future timelines to solve causality puzzles while challenged by the cynical AI Dirua."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Timeline Puzzles:</strong> Actions executed in the present dynamically reshape the architectural future.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Greybox Spatial Design:</strong> Non-intrusive player guidance using lighting, sightlines, and zero text tutorials.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Emergent Solutions:</strong> Modular tools allowing multiple logical solutions per chamber.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://store.steampowered.com/app/2325840/Denbora/" target="_blank" class="store-badge">
-                <span>🎮 Steam Store</span>
-              </a>
-              <a href="https://store.epicgames.com/p/denbora-8a0fc3" target="_blank" class="store-badge">
-                <span>⚡ Epic Games</span>
-              </a>
-              <a href="https://bionicape.com/denbora/" target="_blank" class="store-badge">
-                <span>🌐 Studio Page</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-denbora')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= CARD 3: OBLIVIO ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/oblivio.jpg" alt="Oblivio Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-purple px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  Philosophical Narrative
-                </span>
-                <span class="badge-grant px-2 py-0.5 rounded text-[10px] font-bold shadow-sm">
-                  🏆 Madrid Grant 2023
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Oblivio
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: Lead Designer & Narrative Architect
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-purple-500/60 pl-3 mb-4 leading-relaxed">
-                "An evocative first-person journey into the descent of Alzheimer’s disease. Shift between memories and reality before defining moments vanish."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Dual State Mechanic:</strong> Seamless transitions between 'Congruent' (clear reality) and 'Altered' (surreal distortion).</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Cognitive Recall Puzzles:</strong> Mechanics mimicking memory reconstruction that progressively deteriorate.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Academic Foundation:</strong> Real-world realization of Bachelor/Master thesis on psychiatry in interactive media.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://store.steampowered.com/app/2211340/Oblivio/" target="_blank" class="store-badge">
-                <span>🎮 Steam Store</span>
-              </a>
-              <a href="https://bionicape.com/oblivio/" target="_blank" class="store-badge">
-                <span>🌐 Studio Page</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-oblivio')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= CARD 4: BION CLASH ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/bion-clash.jpg" alt="Bion Clash Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-pink px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  Party Royale • Multiplayer
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[11px] font-medium shadow-sm">
-                  In Development
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Bion Clash
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: Core Systems & Minigame Designer
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-pink-500/60 pl-3 mb-4 leading-relaxed">
-                "Chaotic free-to-play party royale set in a satirical sci-fi universe inspired by Futurama. Navigate a tiered society across Sky, Surface, and Underground."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Procedural Minigames:</strong> Fast-paced races, social deduction challenges, and physics-driven gauntlets.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Ethical F2P Economy:</strong> Cosmetic battle passes and progression pacing strictly avoiding pay-to-win mechanics.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Cross-Play Ready:</strong> Low-poly, cell-shaded optimization across PC, Consoles, and Mobile.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://store.steampowered.com/app/2757510/Bion_Clash/" target="_blank" class="store-badge">
-                <span>🎮 Steam Store</span>
-              </a>
-              <a href="https://store.epicgames.com/es-ES/p/bion-clash-276838" target="_blank" class="store-badge">
-                <span>⚡ Epic Games</span>
-              </a>
-              <a href="https://bionicape.com/bion-clash/" target="_blank" class="store-badge">
-                <span>🌐 Studio Page</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-bion')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= CARD 5: DEFENSE SIMULATIONS ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/defense-sim.svg" alt="Defense Simulation Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-amber px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  Serious Games • Sim Logic
-                </span>
-                <span class="badge-red px-2 py-0.5 rounded text-[10px] font-bold shadow-sm">
-                  🔒 Strict NDA
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Defense & Academic A.I. Sim
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: Simulation Systems & Scenario Lead
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-amber-500/60 pl-3 mb-4 leading-relaxed">
-                "High-fidelity real-time simulation pipelines for defense sector clients, bridging theoretical university A.I. research with Unreal Engine."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Scenario State Logic:</strong> Formulated complex tactical decision trees and objective pass/fail condition networks.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">A.I. Research Integration:</strong> Standardized communication protocols between deep learning models and real-time 3D simulation.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Contract Fulfillment:</strong> Managed deliverable milestones for institutional partners under strict compliance.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://bionicape.com/about/" target="_blank" class="store-badge">
-                <span>🌐 Bionic Ape Engineering</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-defense')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Overview Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= CARD 6: GUNPOWDER AND BLOOD (FORMERLY TERCIOS) ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/215] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/tercios.jpg" alt="Gunpowder and Blood Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-emerald px-2.5 py-0.5 rounded text-[11px] font-bold uppercase shadow-sm">
-                  Strategy &amp; Tactics
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[11px] font-medium shadow-sm">
-                  Tree Games Studios
-                </span>
-              </div>
-            </div>
-
-            <div class="p-6">
-              <h3 class="text-xl font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Gunpowder and Blood
-              </h3>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mb-3">
-                Role: UI/UX, Combat &amp; Systems Designer <span class="text-[var(--text-tertiary)] font-normal">(formerly Tercios: Honor &amp; Glory)</span>
-              </p>
-
-              <blockquote class="text-xs text-[var(--text-secondary)] italic border-l-2 border-emerald-500/60 pl-3 mb-4 leading-relaxed">
-                "Historical RTS set in 16th–17th century Europe, commanding Spanish Tercios with deep army management and tactical battlefield scale."
-              </blockquote>
-
-              <div class="space-y-1.5 text-xs text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Master Systems Documentation:</strong> Authored +200 pages of design docs including the 95-page core GDD.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Economy &amp; Weather Modeling:</strong> Balanced recruitment, resources, supply upkeep and weather impact on troop stamina.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">UI/UX &amp; Campaign 1:</strong> Designed complete mockups for management menus and charted the first campaign's critical path.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-6 pt-0 border-t border-[var(--border)] mt-2 space-y-3">
-            <div class="flex flex-wrap gap-1.5 pt-4">
-              <a href="https://store.steampowered.com/app/2497950/Gunpowder_and_Blood/" target="_blank" class="store-badge">
-                <span>🎮 Steam Store</span>
-              </a>
-              <a href="https://store.epicgames.com/p/tercios-honor-and-glory-801191" target="_blank" class="store-badge">
-                <span>⚡ Epic Games</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-tercios')" class="w-full text-center py-2 rounded-xl btn-breakdown text-xs transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ================= APPLIED RESEARCH, THESES & PROTOTYPES ================= -->
-  <section id="research" class="relative z-10 py-16 md:py-20 border-t border-[var(--border)]">
-    <div class="max-w-6xl mx-auto px-6">
-      
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="text-xs uppercase tracking-widest text-orange-600 dark:text-orange-400 font-bold">
-            Academic Theses &amp; Systems Research
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-black text-[var(--text-primary)] tracking-tight mt-1">
-            Applied Design &amp; Playable Prototypes
-          </h2>
-        </div>
-        <p class="text-xs text-[var(--text-secondary)] max-w-sm font-normal leading-relaxed md:text-right">
-          Master's, Bachelor's and early university/jam prototypes (2021–2024), ordered from most recent to earliest foundational work.
-        </p>
-      </div>
-
-      <!-- RESEARCH GRID (4 CARDS) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-        <!-- ================= RESEARCH CARD 1: FORGED KINGDOMS (TFM) ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/230] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/forged-kingdoms.jpg" alt="Forged Kingdoms Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-amber px-2 py-0.5 rounded text-[10px] font-bold uppercase shadow-sm">
-                  🎓 Master's Thesis (TFM)
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[10px] font-medium shadow-sm">
-                  2024
-                </span>
-              </div>
-            </div>
-
-            <div class="p-5">
-              <h3 class="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Forged Kingdoms <span class="text-xs font-semibold text-[var(--text-tertiary)]">(2024)</span>
-              </h3>
-              <p class="text-[11px] font-semibold text-orange-600 dark:text-orange-400 mb-2">
-                Co-Author &amp; Systems Designer • Master's Thesis (UEM)
-              </p>
-
-              <blockquote class="text-[11px] text-[var(--text-secondary)] italic border-l-2 border-amber-500/60 pl-2.5 mb-3 leading-relaxed">
-                "Forging Realities: Immersive profession simulators, crafting systems, and economic progression."
-              </blockquote>
-
-              <div class="space-y-1 text-[11px] text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">6-Dimension Crafting:</strong> Implemented modular recipe trees, physical anvil interactions and resource progression.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Diegetic Economy:</strong> Designed physical cash-register sinks/sources and moral choice-matters customer dynamics.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Empirical GEQ Testing:</strong> Validated player immersion, competence and engagement through Core GEQ methodology.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-5 pt-0 border-t border-[var(--border)] mt-2 space-y-2">
-            <div class="flex flex-wrap gap-1.5 pt-3">
-              <a href="https://juanfri-16.itch.io/forged-kingdoms" target="_blank" class="store-badge">
-                <span>🎮 Play on itch.io</span>
-              </a>
-              <a href="assets/docs/TFM_Forjar_Realidades_Forged_Kingdoms.pdf" target="_blank" download class="store-badge">
-                <span>📄 Read Thesis (PDF)</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-forged')" class="w-full text-center py-1.5 rounded-xl btn-breakdown text-[11px] transition-all">
-              Read Research Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= RESEARCH CARD 2: MEMORIAS (TFG) ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/230] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/memorias.jpg" alt="Memorias Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-purple px-2 py-0.5 rounded text-[10px] font-bold uppercase shadow-sm">
-                  🎓 Bachelor's Thesis (9/10 Distinction)
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[10px] font-medium shadow-sm">
-                  2023
-                </span>
-              </div>
-            </div>
-
-            <div class="p-5">
-              <h3 class="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Memorias <span class="text-xs font-semibold text-[var(--text-tertiary)]">(2023)</span>
-              </h3>
-              <p class="text-[11px] font-semibold text-orange-600 dark:text-orange-400 mb-2">
-                Solo Designer &amp; Researcher • Bachelor's Thesis (UEM)
-              </p>
-
-              <blockquote class="text-[11px] text-[var(--text-secondary)] italic border-l-2 border-purple-500/60 pl-2.5 mb-3 leading-relaxed">
-                "Designing an interactive narrative experience on the cognitive and social impact of Alzheimer's disease."
-              </blockquote>
-
-              <div class="space-y-1 text-[11px] text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Clinical Mechanics:</strong> Represented memory loss and object impermanence directly through game rules.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Non-Euclidean Urban Space:</strong> Modeled Loja (Granada) 1:1, introducing topological distortions reflecting cognitive decay.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Diegetic Smartphone:</strong> Designed custom narrative progression through calendar leaps and WhatsApp-style logs.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-5 pt-0 border-t border-[var(--border)] mt-2 space-y-2">
-            <div class="flex flex-wrap gap-1.5 pt-3">
-              <a href="https://juanfri-16.itch.io/memorias" target="_blank" class="store-badge">
-                <span>🎮 Play on itch.io</span>
-              </a>
-              <a href="assets/docs/TFG_Memorias_Alzheimer_Ramirez_Aguilera.pdf" target="_blank" download class="store-badge">
-                <span>📄 Read Thesis (PDF)</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-memorias')" class="w-full text-center py-1.5 rounded-xl btn-breakdown text-[11px] transition-all">
-              Read Research Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= RESEARCH CARD 3: TAPAS DE MUSEO ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/230] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/tapas-de-museo.jpg" alt="Tapas de Museo Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-sky px-2 py-0.5 rounded text-[10px] font-bold uppercase shadow-sm">
-                  🏆 4th Place • Game Jam
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[10px] font-medium shadow-sm">
-                  2022
-                </span>
-              </div>
-            </div>
-
-            <div class="p-5">
-              <h3 class="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                Tapas de Museo <span class="text-xs font-semibold text-[var(--text-tertiary)]">(2022)</span>
-              </h3>
-              <p class="text-[11px] font-semibold text-orange-600 dark:text-orange-400 mb-2">
-                Level Designer &amp; Unity Programmer • Neon Jam
-              </p>
-
-              <blockquote class="text-[11px] text-[var(--text-secondary)] italic border-l-2 border-sky-500/60 pl-2.5 mb-3 leading-relaxed">
-                "48-hour rapid prototype combining detective investigation, Madrid's Prado Museum and procedural runner mechanics."
-              </blockquote>
-
-              <div class="space-y-1 text-[11px] text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Infinite Treadmill Generator:</strong> Built a modular road-piece recycling system repositioning distant tiles dynamically.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Collectible Spacing:</strong> Balanced risk/reward placements for tapas pickups under tight obstacle reaction times.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Award-Winning Entry:</strong> Awarded 4th place overall at Universidad Europea Neon Game Jam 2022.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-5 pt-0 border-t border-[var(--border)] mt-2 space-y-2">
-            <div class="flex flex-wrap gap-1.5 pt-3">
-              <a href="https://juanfri-16.itch.io/tapas-de-museo" target="_blank" class="store-badge">
-                <span>🎮 Play on itch.io</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-tapas')" class="w-full text-center py-1.5 rounded-xl btn-breakdown text-[11px] transition-all">
-              Read Jam Breakdown →
-            </button>
-          </div>
-        </article>
-
-        <!-- ================= RESEARCH CARD 4: THE GODSON ================= -->
-        <article class="project-card rounded-2xl theme-card overflow-hidden flex flex-col justify-between group">
-          <div>
-            <!-- Cover Image Banner -->
-            <div class="relative aspect-[460/230] w-full overflow-hidden bg-stone-100 dark:bg-stone-900 border-b border-[var(--border)]">
-              <img src="assets/img/games/the-godson.png" alt="The Godson Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20 pointer-events-none"></div>
-              <div class="absolute top-3 left-3 right-3 flex items-center justify-between">
-                <span class="badge-red px-2 py-0.5 rounded text-[10px] font-bold uppercase shadow-sm">
-                  Action • Level Design
-                </span>
-                <span class="badge-frosted px-2 py-0.5 rounded text-[10px] font-medium shadow-sm">
-                  2021
-                </span>
-              </div>
-            </div>
-
-            <div class="p-5">
-              <h3 class="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-orange-500 transition-colors mb-1">
-                The Godson <span class="text-xs font-semibold text-[var(--text-tertiary)]">(2021)</span>
-              </h3>
-              <p class="text-[11px] font-semibold text-orange-600 dark:text-orange-400 mb-2">
-                Level &amp; Narrative Designer • University Project (2nd Year)
-              </p>
-
-              <blockquote class="text-[11px] text-[var(--text-secondary)] italic border-l-2 border-red-500/60 pl-2.5 mb-3 leading-relaxed">
-                "Top-down stealth-action experience balancing enemy patrol paths, objective flow and tight cover placement."
-              </blockquote>
-
-              <div class="space-y-1 text-[11px] text-[var(--text-secondary)] mb-2">
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">AI Patrol Routing:</strong> Engineered detection cones, alert states and tactical patrol paths for hostile mobsters.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">Spawners &amp; Pacing:</strong> Calculated player sightlines, weapon pick-up pacing and arena encounter triggers.</p>
-                <p>• <strong class="text-[var(--text-primary)] font-semibold">GDD &amp; Web Design:</strong> Wrote complete core mechanics documentation and designed the original project portal.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Links & Actions -->
-          <div class="p-5 pt-0 border-t border-[var(--border)] mt-2 space-y-2">
-            <div class="flex flex-wrap gap-1.5 pt-3">
-              <a href="https://juanfri-16.itch.io/the-godson" target="_blank" class="store-badge">
-                <span>🎮 Play on itch.io</span>
-              </a>
-            </div>
-            <button onclick="openModal('modal-godson')" class="w-full text-center py-1.5 rounded-xl btn-breakdown text-[11px] transition-all">
-              Read Design Breakdown →
-            </button>
-          </div>
-        </article>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ================= EXPERIENCE & LEADERSHIP TIMELINE ================= -->
-  <section id="experience" class="relative z-10 py-14 border-t border-[var(--border)]">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-3">
-        <div>
-          <span class="text-xs uppercase tracking-widest text-orange-600 dark:text-orange-400 font-bold">
-            Career Progression
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-black text-[var(--text-primary)] tracking-tight mt-1">
-            Studio Experience &amp; Responsibilities
-          </h2>
-        </div>
-        <p class="text-xs text-[var(--text-secondary)] max-w-sm font-normal">
-          ~2.5 years of hands-on industry experience across commercial releases, live-ops, B2B simulations and RTS production.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Role 1: Bionic Ape Studios (Discreet representation) -->
-        <div class="theme-card p-6 rounded-2xl flex flex-col justify-between gap-4">
-          <div>
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-orange-600 dark:text-orange-400">Multi-Product Studio Role</span>
-                <h3 class="text-lg font-extrabold text-[var(--text-primary)] mt-0.5">Lead Game Designer &amp; Product Manager</h3>
-                <p class="text-xs font-medium text-[var(--text-secondary)]">Bionic Ape Studios</p>
-              </div>
-              <a href="https://bionicape.com" target="_blank" rel="noopener noreferrer" title="Visit bionicape.com" class="w-9 h-9 rounded-xl bg-[var(--bg-secondary)] border border-[var(--border)] flex items-center justify-center p-1.5 flex-shrink-0 hover:border-orange-500/50 transition-colors">
+        <!-- Role 1: Bionic Ape Studios (Primary Weight) -->
+        <div class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
+          <div class="md:col-span-4 space-y-2">
+            <p class="font-mono-meta text-xs font-medium text-[var(--accent)]">Jul 2024 – Oct 2026</p>
+            <div class="flex items-center gap-2.5">
+              <div class="w-7 h-7 rounded-md bg-[var(--card-bg)] border border-[var(--border)] flex items-center justify-center p-1 flex-shrink-0">
                 <img src="assets/img/studio/BionicApeLogoOriginal.png" alt="Bionic Ape Studios" class="h-full w-auto object-contain">
-              </a>
+              </div>
+              <span class="font-bold text-base text-[var(--text-primary)]">Bionic Ape Studios</span>
             </div>
-            <ul class="text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li>• Directed systems, live-ops retention and economy balancing across shipped PC/Console titles (<em>The Prison</em>, <em>Denbora</em>, <em>Oblivio</em>, <em>Bion Clash</em>).</li>
-              <li>• Managed Steamworks &amp; Epic Games Store release pipelines, sprint coordination, QA triaging and mentoring of interns/juniors.</li>
-              <li>• Led B2B client requirements, deliverable milestones and A.I. integration specs for NDA-protected Defense simulation contracts.</li>
-            </ul>
+            <p class="text-xs text-[var(--text-tertiary)]">
+              <a href="https://bionicape.com" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)] underline underline-offset-2">bionicape.com ↗</a>
+            </p>
           </div>
-          <div class="pt-3 border-t border-[var(--border)] flex items-center justify-between text-[11px]">
-            <span class="text-[var(--text-tertiary)] font-medium">Commercial • F2P • B2B NDA</span>
-            <a href="https://bionicape.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-orange-600 dark:text-orange-400 hover:underline">bionicape.com ↗</a>
+
+          <div class="md:col-span-8">
+            <h3 class="text-lg font-bold text-[var(--text-primary)] mb-2">
+              Lead Game Designer &amp; Product Manager
+            </h3>
+            <p class="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
+              Led design systems, live-ops retention, and production coordination across concurrent commercial titles (<em>The Prison</em>, <em>Denbora</em>, <em>Oblivio</em>, <em>Bion Clash</em>) and NDA-protected Defense simulation contracts.
+            </p>
+            <ul class="text-[13.5px] text-[var(--text-secondary)] space-y-2 leading-relaxed">
+              <li>— Re-architected live-ops retention loops and in-game economies for <em>The Prison</em> (+22% D30 retention) while managing Steamworks and Epic Games Store release schedules.</li>
+              <li>— Directed spatial level design and narrative pacing for Madrid Grant 2023 recipients (<em>Denbora</em> and <em>Oblivio</em>), coordinating sprints, QA triaging, and intern/junior mentorship.</li>
+              <li>— Acted as client-facing systems lead on confidential Defense &amp; University A.I. simulation pipelines, delivering 100% of contractual milestones on schedule.</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Role 2: Tree Games Studios -->
-        <div class="theme-card p-6 rounded-2xl flex flex-col justify-between gap-4">
-          <div>
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">2023 • Strategy Production</span>
-                <h3 class="text-lg font-extrabold text-[var(--text-primary)] mt-0.5">Game Design Intern (Systems, UI/UX &amp; Level)</h3>
-                <p class="text-xs font-medium text-[var(--text-secondary)]">Tree Games Studios • <em>Gunpowder and Blood</em></p>
-              </div>
-              <span class="badge-emerald px-2.5 py-1 rounded-lg text-[10px] font-bold flex-shrink-0">RTS</span>
-            </div>
-            <ul class="text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li>• Authored +200 pages of core gameplay and systems documentation, including the 95-page GDD for <em>Gunpowder and Blood</em> (formerly <em>Tercios: Honor and Glory</em>).</li>
-              <li>• Designed economic balance sheets, unit/weather combat modifiers and UI/UX menu wireframes across management and tactical screens.</li>
-              <li>• Structured Campaign 1 critical path pacing, AI encounter progression and early QA balance sweeps.</li>
-            </ul>
+        <!-- Role 2: Tree Games Studios (Compact Internship Row) -->
+        <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
+          <div class="md:col-span-4 space-y-1.5">
+            <p class="font-mono-meta text-xs text-[var(--text-tertiary)]">Jan 2023 – May 2023</p>
+            <p class="font-bold text-base text-[var(--text-primary)]">Tree Games Studios</p>
+            <p class="text-xs text-[var(--text-tertiary)]">
+              <a href="https://store.steampowered.com/app/2497950/Gunpowder_and_Blood/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent)] underline underline-offset-2">Gunpowder and Blood (Steam) ↗</a>
+            </p>
           </div>
-          <div class="pt-3 border-t border-[var(--border)] flex items-center justify-between text-[11px]">
-            <span class="text-[var(--text-tertiary)] font-medium">Systems • Economy • Documentation</span>
-            <a href="https://store.steampowered.com/app/2497950/Gunpowder_and_Blood/" target="_blank" rel="noopener noreferrer" class="font-semibold text-orange-600 dark:text-orange-400 hover:underline">Steam Page ↗</a>
+
+          <div class="md:col-span-8">
+            <h3 class="text-base font-bold text-[var(--text-primary)] mb-2">
+              Game Design Intern — Systems, UI/UX &amp; Level Design
+            </h3>
+            <p class="text-[13.5px] text-[var(--text-secondary)] leading-relaxed">
+              Primary documenter and systems designer on <em>Gunpowder and Blood</em> (formerly <em>Tercios: Honor and Glory</em>). Authored +200 pages of gameplay documentation including the 95-page core GDD, balanced army recruitment and weather attrition economies, produced management menu wireframes, and mapped Campaign 1's critical path.
+            </p>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ================= SKILLS & PIPELINE MATRIX ================= -->
-  <section id="skills" class="relative z-10 py-16 md:py-20 border-t border-[var(--border)]">
-    <div class="max-w-6xl mx-auto px-6">
-      
-      <div class="text-center max-w-xl mx-auto mb-12">
-        <span class="text-xs uppercase tracking-widest text-orange-600 dark:text-orange-400 font-bold">
-          Core Competencies
-        </span>
-        <h2 class="text-3xl font-black text-[var(--text-primary)] tracking-tight mt-1">
-          Technical Stack & Disciplines
+  <!-- ================= APPLIED RESEARCH & EARLY PROTOTYPES ================= -->
+  <section id="research" class="py-14 md:py-16 border-t border-[var(--border)]">
+    <div class="max-w-5xl mx-auto px-6">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-10">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
+            Applied Research &amp; Playable Theses
+          </h2>
+          <p class="text-sm text-[var(--text-secondary)] mt-1">
+            Master's and Bachelor's research vertical slices with full downloadable papers, plus early prototypes.
+          </p>
+        </div>
+        <span class="font-mono-meta text-xs text-[var(--text-tertiary)]">2021 – 2024 · UEM</span>
+      </div>
+
+      <!-- THESES (2 Clean Columns) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-12">
+
+        <!-- FORGED KINGDOMS (2024) -->
+        <article class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <button type="button" onclick="openModal('modal-forged')" class="block w-full text-left focus:outline-none">
+            <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+              <img src="assets/img/games/forged-kingdoms.jpg" alt="Forged Kingdoms Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+            </div>
+            <div class="p-6">
+              <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                <span class="tag-gold">Master's Thesis (TFM)</span>
+                <span class="tag-muted">2024 · Unity C#</span>
+              </div>
+              <h3 class="text-xl font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                Forged Kingdoms <span class="text-sm font-normal text-[var(--text-tertiary)]">(2024)</span>
+              </h3>
+              <p class="text-xs text-[var(--text-tertiary)] mt-0.5 mb-3">Co-Author &amp; Systems Designer · Universidad Europea de Madrid</p>
+              <p class="text-[13.5px] text-[var(--text-secondary)] leading-relaxed">
+                First-person medieval blacksmith simulator testing 6-dimension crafting trees, a diegetic cash register economy, and moral customer orders—empirically validated via Core GEQ testing (3.64/4 Immersion, 3.36/4 Mastery, n=11).
+              </p>
+            </div>
+          </button>
+          <div class="px-6 py-3.5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-forged')" class="text-xs font-bold text-[var(--accent)] hover:underline">Research Breakdown →</button>
+            <div class="flex items-center gap-3.5">
+              <a href="https://juanfri-16.itch.io/forged-kingdoms" target="_blank" class="subtle-link">Play on itch.io ↗</a>
+              <a href="assets/docs/TFM_Forjar_Realidades_Forged_Kingdoms.pdf" target="_blank" download class="subtle-link">Thesis PDF ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- MEMORIAS (2023) -->
+        <article id="memorias-card" class="work-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <button type="button" onclick="openModal('modal-memorias')" class="block w-full text-left focus:outline-none">
+            <div class="aspect-[460/215] w-full overflow-hidden bg-[var(--bg-subtle)] border-b border-[var(--border)]">
+              <img src="assets/img/games/memorias.jpg" alt="Memorias Cover" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+            </div>
+            <div class="p-6">
+              <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                <span class="tag-gold">Bachelor's Thesis · 9/10 Distinction</span>
+                <span class="tag-muted">2023 · Unity &amp; Inky</span>
+              </div>
+              <h3 class="text-xl font-bold text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                Memorias <span class="text-sm font-normal text-[var(--text-tertiary)]">(2023)</span>
+              </h3>
+              <p class="text-xs text-[var(--text-tertiary)] mt-0.5 mb-3">Solo Designer &amp; Researcher · Universidad Europea de Madrid</p>
+              <p class="text-[13.5px] text-[var(--text-secondary)] leading-relaxed">
+                Isometric Alzheimer's narrative set in a 1:1 recreation of Loja (Granada) using non-Euclidean street distortions, diegetic smartphone logs, and Inky branching dialogue. Served as the foundation behind the commercial title <em>Oblivio</em>.
+              </p>
+            </div>
+          </button>
+          <div class="px-6 py-3.5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3 bg-[var(--bg-subtle)]/40">
+            <button type="button" onclick="openModal('modal-memorias')" class="text-xs font-bold text-[var(--accent)] hover:underline">Research Breakdown →</button>
+            <div class="flex items-center gap-3.5">
+              <a href="https://juanfri-16.itch.io/memorias" target="_blank" class="subtle-link">Play on itch.io ↗</a>
+              <a href="assets/docs/TFG_Memorias_Alzheimer_Ramirez_Aguilera.pdf" target="_blank" download class="subtle-link">Thesis PDF ↓</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- EARLY PROTOTYPES ARCHIVE LIST (Compact Horizontal Rows, No Competing Cards) -->
+      <div>
+        <h3 class="font-mono-meta text-xs uppercase tracking-wider text-[var(--text-tertiary)] mb-4">
+          Early University &amp; Game Jam Prototypes (2021–2022)
+        </h3>
+
+        <div class="divide-y divide-[var(--border)] border-t border-b border-[var(--border)]">
+          <!-- Tapas de Museo (2022) -->
+          <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <button type="button" onclick="openModal('modal-tapas')" class="w-16 h-12 rounded-md overflow-hidden border border-[var(--border)] bg-[var(--bg-subtle)] flex-shrink-0">
+                <img src="assets/img/games/tapas-de-museo.jpg" alt="Tapas de Museo" class="w-full h-full object-cover">
+              </button>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="openModal('modal-tapas')" class="font-bold text-sm text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors">
+                    Tapas de Museo (2022)
+                  </button>
+                  <span class="tag-gold">4th Place · Neon Jam</span>
+                </div>
+                <p class="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
+                  48h Unity prototype — Level Designer &amp; Programmer. Infinite treadmill road-module recycler and risk/reward collectible spacing.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 flex-shrink-0 pl-20 sm:pl-0">
+              <button type="button" onclick="openModal('modal-tapas')" class="text-xs font-semibold text-[var(--accent)] hover:underline">Breakdown →</button>
+              <a href="https://juanfri-16.itch.io/tapas-de-museo" target="_blank" class="subtle-link">itch.io ↗</a>
+            </div>
+          </div>
+
+          <!-- The Godson (2021) -->
+          <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <button type="button" onclick="openModal('modal-godson')" class="w-16 h-12 rounded-md overflow-hidden border border-[var(--border)] bg-[var(--bg-subtle)] flex-shrink-0">
+                <img src="assets/img/games/the-godson.png" alt="The Godson" class="w-full h-full object-cover">
+              </button>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="openModal('modal-godson')" class="font-bold text-sm text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors">
+                    The Godson (2021)
+                  </button>
+                  <span class="tag-muted">2nd-Year Project</span>
+                </div>
+                <p class="text-xs text-[var(--text-secondary)] mt-0.5 leading-relaxed">
+                  Top-down stealth-action vertical slice — Level &amp; Narrative Designer. Enemy AI patrol cones, cover spacing, and encounter triggers.
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 flex-shrink-0 pl-20 sm:pl-0">
+              <button type="button" onclick="openModal('modal-godson')" class="text-xs font-semibold text-[var(--accent)] hover:underline">Breakdown →</button>
+              <a href="https://juanfri-16.itch.io/the-godson" target="_blank" class="subtle-link">itch.io ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CAPABILITIES (OPEN EDITORIAL MATRIX, NO OUTER BOX) ================= -->
+  <section id="capabilities" class="py-14 md:py-16 border-t border-[var(--border)]">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
+          Capabilities &amp; Technical Stack
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <!-- Pillar 1: Game Design -->
-        <div class="theme-card p-6 rounded-2xl">
-          <div class="w-10 h-10 rounded-xl badge-amber flex items-center justify-center font-bold text-base mb-4 shadow-sm">
-            🎮
-          </div>
-          <h3 class="font-extrabold text-[var(--text-primary)] text-base mb-3">Game Design</h3>
-          <ul class="text-xs text-[var(--text-secondary)] space-y-2 font-normal">
-            <li>• System & Mechanics Design</li>
-            <li>• Economy & Mathematical Balance</li>
-            <li>• Level Design & Greyboxing</li>
-            <li>• Live-Ops Retention Loops</li>
-            <li>• Combat Pacing & Encounters</li>
-            <li>• Comprehensive GDD Authoring</li>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <h3 class="font-mono-meta text-xs uppercase tracking-wider text-[var(--accent)] font-medium pb-3 mb-4 border-b border-[var(--gold-border)]">
+            Game &amp; Systems Design
+          </h3>
+          <ul class="text-[13.5px] text-[var(--text-secondary)] space-y-2.5 leading-relaxed">
+            <li>Core gameplay loops, state machines, and modular mechanics</li>
+            <li>Economy balancing (faucets, sinks, progression curves, ethical F2P)</li>
+            <li>Level design, greybox blockouts, sightlines, and non-verbal onboarding</li>
+            <li>Master GDD authoring (+200 pages) and combat/encounter pacing</li>
           </ul>
         </div>
 
-        <!-- Pillar 2: Engines & Prototyping -->
-        <div class="theme-card p-6 rounded-2xl">
-          <div class="w-10 h-10 rounded-xl badge-sky flex items-center justify-center font-bold text-base mb-4 shadow-sm">
-            ⚡
-          </div>
-          <h3 class="font-extrabold text-[var(--text-primary)] text-base mb-3">Engines & Tech</h3>
-          <ul class="text-xs text-[var(--text-secondary)] space-y-2 font-normal">
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">Unreal Engine 5</strong> (Blueprints)</li>
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">Unity</strong> (C# / Scripting)</li>
-            <li>• Git / GitHub Version Control</li>
-            <li>• Blender (Blockouts / Greybox)</li>
-            <li>• Rapid Gameplay Prototyping</li>
-            <li>• Telemetry & Data Analytics</li>
+        <div>
+          <h3 class="font-mono-meta text-xs uppercase tracking-wider text-[var(--accent)] font-medium pb-3 mb-4 border-b border-[var(--gold-border)]">
+            Production &amp; Client Ops
+          </h3>
+          <ul class="text-[13.5px] text-[var(--text-secondary)] space-y-2.5 leading-relaxed">
+            <li>Steamworks &amp; Epic Games Store publishing and live-ops patch cadence</li>
+            <li>Agile / Scrum sprint planning, Jira, Confluence, and QA triaging</li>
+            <li>B2B client requirements, NDA milestone compliance, and public grant delivery</li>
+            <li>Cross-disciplinary coordination and mentoring interns &amp; junior designers</li>
           </ul>
         </div>
 
-        <!-- Pillar 3: Studio Operations & Publishing -->
-        <div class="theme-card p-6 rounded-2xl">
-          <div class="w-10 h-10 rounded-xl badge-emerald flex items-center justify-center font-bold text-base mb-4 shadow-sm">
-            🚀
-          </div>
-          <h3 class="font-extrabold text-[var(--text-primary)] text-base mb-3">Operations & Publishing</h3>
-          <ul class="text-xs text-[var(--text-secondary)] space-y-2 font-normal">
-            <li>• Steamworks & EGS Publishing</li>
-            <li>• Agile / Scrum Sprint Planning</li>
-            <li>• Jira & Confluence Administration</li>
-            <li>• B2B Client Negotiations</li>
-            <li>• QA Pipelines & Issue Triaging</li>
-            <li>• Team Mentoring (Interns/Juniors)</li>
+        <div>
+          <h3 class="font-mono-meta text-xs uppercase tracking-wider text-[var(--accent)] font-medium pb-3 mb-4 border-b border-[var(--gold-border)]">
+            Engines, Tools &amp; Background
+          </h3>
+          <ul class="text-[13.5px] text-[var(--text-secondary)] space-y-2.5 leading-relaxed">
+            <li><strong class="text-[var(--text-primary)] font-semibold">Unreal Engine 5</strong> (Blueprints) &amp; <strong class="text-[var(--text-primary)] font-semibold">Unity</strong> (C#, ScriptableObjects, Inky)</li>
+            <li>Git / GitHub, Blender blockouts, Miro, and GEQ playtest validation</li>
+            <li>MSc in Game Design (UEM, 2024) &amp; BSc in Game Design (UEM, 2023)</li>
+            <li>Spanish (Native) · English (C1 Full Professional) · French (Basic)</li>
           </ul>
         </div>
-
-        <!-- Pillar 4: Education & Languages -->
-        <div class="theme-card p-6 rounded-2xl">
-          <div class="w-10 h-10 rounded-xl badge-purple flex items-center justify-center font-bold text-base mb-4 shadow-sm">
-            🎓
-          </div>
-          <h3 class="font-extrabold text-[var(--text-primary)] text-base mb-3">Background & Languages</h3>
-          <ul class="text-xs text-[var(--text-secondary)] space-y-2 font-normal">
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">Master’s in Game Design</strong> (UEM, 2024)</li>
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">Bachelor’s in Game Design</strong> (UEM, 2023)</li>
-            <li>• Theses: Cognitive Narrative &amp; Economy</li>
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">English:</strong> C1 (Full Professional)</li>
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">Spanish:</strong> Native</li>
-            <li>• <strong class="text-[var(--text-primary)] font-semibold">French:</strong> Basic</li>
-          </ul>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ================= ABOUT & CV CALLOUT ================= -->
-  <section id="about" class="relative z-10 py-16 md:py-20 border-t border-[var(--border)]">
-    <div class="max-w-4xl mx-auto px-6">
-      <div class="theme-card p-8 sm:p-10 rounded-2xl">
-        
-        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-[var(--border)]">
-          <div class="flex items-center gap-4">
-            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-orange-500/40 shadow-md flex-shrink-0 bg-stone-100 dark:bg-stone-900">
-              <img src="assets/img/profile/IMG_20260421_145154208_avatar.jpg" alt="Juan Francisco Ramírez Aguilera" class="w-full h-full object-cover">
-            </div>
-            <div>
-              <h2 class="text-2xl font-black text-[var(--text-primary)] tracking-tight">Juan Francisco Ramírez Aguilera</h2>
-              <p class="text-xs font-semibold text-orange-600 dark:text-orange-400 mt-0.5">Lead Game Designer & Product Manager</p>
-              <p class="text-[11px] font-medium text-[var(--text-tertiary)] mt-0.5">Málaga, Spain • Open to Remote &amp; Relocation • English (C1)</p>
-            </div>
-          </div>
-          <!-- Download CV Buttons -->
-          <div class="flex flex-wrap items-center gap-2.5">
-            <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf" target="_blank" download class="px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold text-xs transition-colors flex items-center gap-1.5 shadow-sm">
-              <span>📄 Download Game Design CV</span>
-            </a>
-            <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf" target="_blank" download class="px-4 py-2 rounded-xl theme-btn-secondary font-bold text-xs transition-colors flex items-center gap-1.5 shadow-sm">
-              <span>📋 Download Production CV</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="py-6 text-sm text-[var(--text-secondary)] leading-relaxed space-y-4">
-          <p>
-            My work is centered around the intersection of <strong class="text-[var(--text-primary)] font-semibold">systems design, mathematical balance, and evocative player experience</strong>. Throughout my career at Bionic Ape and Tree Games Studios, I've had the privilege of leading multidisciplinary teams, designing live-ops retention mechanics for online MMORPGs, authoring environmental storytelling in puzzle games, and structuring confidential simulation systems for defense partners.
-          </p>
-          <p>
-            I believe that great design is not just creative vision; it is clear technical documentation, rigorous iterative playtesting, and seamless cross-disciplinary communication between programming, art, and business operations.
-          </p>
-        </div>
-
-        <div class="pt-6 border-t border-[var(--border)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[var(--text-tertiary)]">
-          <span>Universidad Europea de Madrid (Master + Bachelor)</span>
-          <div class="flex flex-wrap items-center gap-4">
-            <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="text-orange-600 dark:text-orange-400 font-semibold hover:underline">LinkedIn ↗</a>
-            <span class="text-[var(--text-primary)] font-semibold">Open to full-time, remote &amp; relocation</span>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ================= CONTACT FOOTER ================= -->
-  <footer id="contact" class="relative z-10 py-16 md:py-20 border-t border-[var(--border)]" style="background-color: var(--bg-secondary);">
-    <div class="max-w-6xl mx-auto px-6 text-center">
-      
-      <span class="text-xs uppercase tracking-widest text-orange-600 dark:text-orange-400 font-bold">Let's Connect</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-[var(--text-primary)] tracking-tight mt-2 mb-4">
-        Ready to build memorable games together?
-      </h2>
-      <p class="text-sm text-[var(--text-secondary)] max-w-md mx-auto mb-8 leading-relaxed">
-        Always open to discussing new game design opportunities, studio roles, and technical collaborations.
-      </p>
+  <!-- ================= UNIFIED ABOUT & CONTACT FOOTER ================= -->
+  <footer id="contact" class="py-14 md:py-16 border-t border-[var(--border)]" style="background-color: var(--bg-subtle);">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[var(--border)]">
 
-      <div class="flex flex-wrap justify-center gap-4 text-sm font-semibold mb-12">
-        <a href="mailto:juanfran.ragui@gmail.com" class="px-6 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white transition-all shadow-md hover:shadow-lg">
-          ✉️ juanfran.ragui@gmail.com
-        </a>
-        <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl theme-btn-secondary transition-colors">
-          💼 LinkedIn ↗
-        </a>
-        <a href="tel:+34689863298" class="px-6 py-3 rounded-xl theme-btn-secondary transition-colors">
-          📞 +34 689863298
-        </a>
+        <!-- Left: Philosophy -->
+        <div class="md:col-span-7 space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--text-primary)]">
+            Let's talk about your next project.
+          </h2>
+          <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+            I work best at the intersection of systems design, mathematical balance, and hands-on production—turning ambiguous creative or client goals into clear technical documentation, tested mechanics, and shipped milestones.
+          </p>
+          <p class="font-mono-meta text-xs text-[var(--text-tertiary)]">
+            Based in Málaga, Spain · Available for full-time roles (Remote or Relocation)
+          </p>
+        </div>
+
+        <!-- Right: Direct Contact (With 1-click Copy Email) -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center justify-between gap-2 p-3 rounded-lg bg-[var(--card-bg)] border border-[var(--border)]">
+            <a href="mailto:juanfran.ragui@gmail.com" class="text-sm font-semibold text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors truncate">
+              juanfran.ragui@gmail.com
+            </a>
+            <button type="button" id="copy-email-btn" onclick="copyEmail()" class="px-2.5 py-1 rounded text-[11px] font-mono-meta font-medium border border-[var(--border)] text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors flex-shrink-0">
+              Copy
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 text-xs font-semibold">
+            <a href="https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera" target="_blank" rel="noopener noreferrer" class="p-3 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] hover:border-[var(--accent)] text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors flex items-center justify-between">
+              <span>LinkedIn</span>
+              <span>↗</span>
+            </a>
+            <a href="tel:+34689863298" class="p-3 rounded-lg bg-[var(--card-bg)] border border-[var(--border)] hover:border-[var(--accent)] text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors flex items-center justify-between">
+              <span>+34 689 863 298</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 pt-1 text-xs font-semibold">
+            <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf" target="_blank" download class="px-3 py-2.5 rounded-md btn-primary text-center">
+              Game Design CV ↓
+            </a>
+            <a href="assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf" target="_blank" download class="px-3 py-2.5 rounded-md btn-outline bg-[var(--card-bg)] text-center">
+              Production CV ↓
+            </a>
+          </div>
+        </div>
+
       </div>
 
-      <div class="pt-8 border-t border-[var(--border)] flex flex-col sm:flex-row items-center justify-between text-xs text-[var(--text-tertiary)] gap-4">
-        <span>© 2026 Juan Francisco Ramírez Aguilera. All rights reserved.</span>
-        <span>Portfolio: <a href="https://srjuanfri.github.io" class="text-orange-600 dark:text-orange-400 font-semibold hover:underline">srjuanfri.github.io</a></span>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[var(--text-tertiary)] gap-2">
+        <span>© 2026 Juan Francisco Ramírez Aguilera</span>
+        <span class="font-mono-meta">srjuanfri.github.io</span>
       </div>
-
     </div>
   </footer>
 
-  <!-- ================= CASE STUDY INTERACTIVE MODAL ================= -->
-  <div id="case-study-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 transition-opacity" style="background-color: var(--modal-overlay); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);" onclick="handleModalBackdropClick(event)">
-    <div class="theme-card w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl p-6 sm:p-8 relative shadow-2xl" onclick="event.stopPropagation()">
-      <button onclick="closeModal()" aria-label="Close modal" class="absolute top-5 right-5 text-[var(--text-tertiary)] hover:text-[var(--text-primary)] text-xl font-bold w-8 h-8 rounded-lg flex items-center justify-center hover:bg-[var(--bg-secondary)] transition-colors">
-        ✕
+  <!-- ================= CASE STUDY MODAL ================= -->
+  <div id="case-study-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4" style="background-color: var(--modal-overlay); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);" onclick="handleModalBackdropClick(event)">
+    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-xl p-6 sm:p-8 relative shadow-2xl border border-[var(--border)]" style="background-color: var(--card-bg);" onclick="event.stopPropagation()">
+      <button type="button" onclick="closeModal()" aria-label="Close modal" class="absolute top-5 right-5 text-[var(--text-tertiary)] hover:text-[var(--text-primary)] w-8 h-8 rounded-md flex items-center justify-center hover:bg-[var(--bg-subtle)] transition-colors">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
 
-      <div id="modal-content">
-        <!-- Injected via JavaScript -->
-      </div>
+      <div id="modal-content"></div>
     </div>
   </div>
 
@@ -1239,125 +900,135 @@
     const modalData = {
       'modal-prison': {
         image: "assets/img/games/the-prison.jpg",
-        tag: "MMORPG • Live-Ops & Economy Overhaul",
-        title: "The Prison — Live-Ops Retention & System Overhaul",
-        role: "Lead Game Designer & Product Manager (2024)",
+        meta: "MMORPG · LIVE-OPS & PRODUCT · RELEASED 2024",
+        title: "The Prison — Live-Ops Retention & Economy Overhaul",
+        role: "Lead Game Designer & Product Manager · Bionic Ape Studios",
+        scope: "Windows, Steam Deck, Linux, macOS · Steamworks & Epic Games Store",
         steamUrl: "https://store.steampowered.com/app/1889920/The_Prison/",
         epicUrl: "https://store.epicgames.com/es-ES/p/the-prison-f6cb95",
         studioUrl: "https://bionicape.com/the-prison/",
-        overview: "A turn-based multiplayer MMORPG set in a high-security penitentiary. Players manage daily routines, gang alliances, contraband markets, and escape masterplans.",
-        problem: "Post-launch player telemetry showed high drop-offs at mid-game progression once players exhausted initial questlines. The core loop lacked sustainable incentives to re-engage lapsed players.",
-        solution: "Redesigned the entire daily and seasonal event progression loop. Rebalanced the resource faucets and sinks in the inmate trade market to stabilize in-game currency and disincentivize hoarding.",
-        takeaway: "Achieved a +22% improvement in 30-day player retention (D30), re-engaging lapsed community members and establishing a smooth automated live-ops patch cadence on Steam."
+        overview: "Turn-based multiplayer MMORPG set in a high-security penitentiary where players navigate daily routines, inmate alliances, contraband trade, and escape planning.",
+        problem: "Post-launch telemetry showed mid-game drop-off once players finished initial questlines, amplified by currency hoarding and inflation in the contraband trade market.",
+        execution: "Redesigned daily and seasonal event progression loops, rebalanced currency faucets and sinks across inmate trading, and managed an ongoing Steamworks & Epic Games Store patch pipeline aligned with QA bug triaging and community feedback.",
+        outcome: "Achieved a +22% improvement in 30-day player retention (D30), re-engaging lapsed cohorts and stabilizing live-ops update cadence."
       },
       'modal-denbora': {
         image: "assets/img/games/denbora.jpg",
-        tag: "3D Puzzle Adventure • Time Manipulation",
+        meta: "3D PUZZLE ADVENTURE · UNREAL ENGINE · MADRID GRANT 2023",
         title: "Denbora — Non-Intrusive Spatial Level Design",
-        role: "Level Designer & Narrative Lead • Bionic Ape",
+        role: "Level Designer & Narrative Lead · Bionic Ape Studios",
+        scope: "Unreal Engine · PC (Steam & Epic Games Store)",
         grant: "Recipient of the 2023 Video Game Project Grant from the Community of Madrid",
         steamUrl: "https://store.steampowered.com/app/2325840/Denbora/",
         epicUrl: "https://store.epicgames.com/p/denbora-8a0fc3",
         studioUrl: "https://bionicape.com/denbora/",
-        overview: "A first-person 3D puzzle adventure revolving around temporal causality across present and future timelines, provoked and tested by the cynical AI Dirua.",
-        problem: "Teaching multi-layered time manipulation and cause-and-effect mechanics to players without breaking immersion with intrusive pop-up tutorials or text walls.",
-        solution: "Built a progressive whitebox corridor system in Unreal Engine where each room organically forces the player to discover one new mechanic rule before opening the gate. Used lighting, sightlines, and environmental ruins to guide the camera naturally.",
-        takeaway: "Verified that over 90% of playtesters completed the opening gauntlet without hints, validating the non-verbal environmental guidance pipeline and securing regional government funding."
+        overview: "First-person temporal causality adventure where actions executed in the present dynamically alter future architectural states under the supervision of cynical AI Dirua.",
+        problem: "Teaching multi-layered time manipulation and cause-and-effect mechanics without breaking immersion through tutorial pop-ups or text walls.",
+        execution: "Built progressive Unreal Engine whitebox corridors where lighting, sightlines, and architectural ruins organically force the player to discover one rule per chamber while enabling multiple emergent causal solutions. Oversaw milestone builds and grant compliance deliverables.",
+        outcome: "Over 90% of playtesters completed the opening gauntlet without hints, validating the non-verbal onboarding pipeline and supporting regional public funding."
       },
       'modal-oblivio': {
         image: "assets/img/games/oblivio.jpg",
-        tag: "Philosophical Narrative • Serious Game",
-        title: "Oblivio — Representing Alzheimer's Through Game Mechanics",
-        role: "Lead Designer & Narrative Architect • Bionic Ape",
+        meta: "NARRATIVE & SERIOUS GAME · MADRID GRANT 2023",
+        title: "Oblivio — Translating Cognitive Research into Gameplay",
+        role: "Lead Designer & Narrative Architect · Bionic Ape Studios",
+        scope: "PC (Steam) · Commercial evolution of 2023 TFG (Memorias)",
         grant: "Recipient of the 2023 Video Game Project Grant from the Community of Madrid",
         steamUrl: "https://store.steampowered.com/app/2211340/Oblivio/",
         studioUrl: "https://bionicape.com/oblivio/",
-        overview: "An evocative story-driven exploration of memory loss, love, and identity erosion as a protagonist slowly descends into Alzheimer's disease.",
-        problem: "How to authentically represent cognitive decay, disorientation, and emotional vulnerability without frustrating the player into quitting.",
-        solution: "Invented the Dual State Mechanic: shifting between 'Congruent' (clear, familiar reality) and 'Altered' (fragmented, distorted, surreal). Puzzles mimic memory recall tasks that progressively distort as the disease advances, creating deep player empathy.",
-        takeaway: "Realized the academic research of Bachelor/Master thesis into a commercially viable game, recognized with official Madrid game development grants."
+        overview: "First-person narrative exploration of memory loss, love, and identity erosion as a protagonist progressively experiences Alzheimer's disease.",
+        problem: "Communicating cognitive decay, disorientation, and vulnerability through interactive mechanics without frustrating players into abandoning the experience.",
+        execution: "Created the Dual State Mechanic—shifting between 'Congruent' reality and 'Altered' surreal distortion—paired with memory-recall puzzles that progressively deteriorate in clarity.",
+        outcome: "Converted the research framework from my 2023 Bachelor's thesis (Memorias) into a commercially scoped project awarded regional Madrid funding."
       },
       'modal-bion': {
         image: "assets/img/games/bion-clash.jpg",
-        tag: "Party Royale • Cross-Play Multiplayer",
-        title: "Bion Clash — Procedural Minigames & Ethical F2P",
-        role: "Core Systems & Minigame Designer • Bionic Ape",
+        meta: "PARTY ROYALE · CROSS-PLAY F2P · IN DEVELOPMENT",
+        title: "Bion Clash — Procedural Minigames & Ethical F2P Economy",
+        role: "Core Systems & Minigame Designer · Bionic Ape Studios",
+        scope: "PC, Consoles & Mobile · Steam & Epic Games Store",
         steamUrl: "https://store.steampowered.com/app/2757510/Bion_Clash/",
         epicUrl: "https://store.epicgames.com/es-ES/p/bion-clash-276838",
         studioUrl: "https://bionicape.com/bion-clash/",
-        overview: "A chaotic free-to-play party royale set in a satirical sci-fi universe inspired by Futurama, navigating sky elites, surface workers, and underground outcasts.",
-        problem: "Creating an ever-fresh party game experience while balancing monetization curves so that free players never feel outclassed by paying users.",
-        solution: "Designed modular rules for procedural minigames (frantic races, hide-and-seek, social deduction, casual shooters). Structured a battle pass and cosmetic progression curve strictly free from pay-to-win elements.",
-        takeaway: "Engineered gameplay loops suitable for low-poly cell-shaded performance across PC, Consoles (Xbox, PlayStation, Switch), and Mobile."
-      },
-      'modal-defense': {
-        image: "assets/img/games/defense-sim.svg",
-        tag: "Confidential • Serious Game Simulations",
-        title: "High-Fidelity Defense Simulations & University A.I.",
-        role: "Simulation Systems Lead • Bionic Ape (NDA Protected)",
-        studioUrl: "https://bionicape.com/about/",
-        overview: "High-fidelity simulation architectures for Defense sector clients, integrating applied academic A.I. research models into real-time interactive game engines.",
-        problem: "Translating rigorous, real-world operational doctrine into deterministic state machines without lagging real-time 3D rendering.",
-        solution: "Architected multi-agent behavior trees and mission pass/fail evaluation matrices. Standardized the API bridge connecting university machine learning models with Unreal Engine simulation clients.",
-        takeaway: "Delivered 100% of contract milestones on time, establishing a multi-year collaborative pipeline between Bionic Ape and institutional partners."
+        overview: "Satirical sci-fi free-to-play party royale set across Sky, Surface, and Underground districts.",
+        problem: "Keeping short multiplayer rounds replayable while building a monetization structure that never gives paying players competitive advantages.",
+        execution: "Designed modular rulesets for procedural minigames (physics gauntlets, races, social deduction, casual shooters) and structured a strictly cosmetic battle pass and progression curve.",
+        outcome: "Delivered cross-play-ready gameplay loops tuned for stylized low-poly performance across PC, Consoles, and Mobile."
       },
       'modal-tercios': {
         image: "assets/img/games/tercios.jpg",
-        tag: "Historical Strategy • Economy & Balancing",
-        title: "Gunpowder and Blood (formerly Tercios: Honor and Glory) — Economic Modeling & Systems GDD",
-        role: "UI/UX, Combat & Systems Designer • Tree Games Studios (2023)",
+        meta: "HISTORICAL RTS · TREE GAMES STUDIOS · JAN–MAY 2023",
+        title: "Gunpowder and Blood (formerly Tercios: Honor and Glory)",
+        role: "Game Design Intern — UI/UX, Combat & Systems · Tree Games Studios",
+        scope: "PC (Steam & Epic Games Store) · +200 Pages Design Documentation",
         steamUrl: "https://store.steampowered.com/app/2497950/Gunpowder_and_Blood/",
         epicUrl: "https://store.epicgames.com/p/tercios-honor-and-glory-801191",
-        overview: "Historical tactical strategy title (formerly Tercios: Honor and Glory) commanding Spanish Tercios during the 16th and 17th centuries in Europe, innovating on the Total War formula through army management and tactical scale.",
-        problem: "Balancing historical army composition (tercio pike-and-shot formations), dynamic weather and multi-tier supply economics while documenting dozens of interconnected systems without communication bottlenecks.",
-        solution: "Authored +200 pages of modular design documentation, including the 95-page core GDD. Designed mathematical models for resource sinks, unit recruitment, weather attrition and complete UI/UX wireframes for army and city management.",
-        takeaway: "Delivered the master economic balance sheet and core GDD that defined the title's production pipeline, tactical combat rules and campaign progression."
+        overview: "Historical tactical RTS commanding 16th–17th century Spanish Tercios with expanded army logistics and battlefield scale.",
+        problem: "Balancing pike-and-shot formations, dynamic weather attrition, and multi-tier supply economics while keeping dozens of interconnected systems aligned across engineering and art.",
+        execution: "Authored +200 pages of modular gameplay documentation (including the 95-page core GDD), built economic and weather stamina balance models, designed management UI/UX wireframes, and mapped Campaign 1's critical path.",
+        outcome: "Delivered the core design bible, economic balance tables, and menu mockups guiding the studio's tactical combat and campaign pipeline."
+      },
+      'modal-defense': {
+        image: "",
+        meta: "B2B SERIOUS GAMES · UNREAL ENGINE · STRICT NDA",
+        title: "Defense Simulations & Academic A.I. Integration",
+        role: "Simulation Systems & Scenario Lead · Bionic Ape Studios",
+        scope: "Unreal Engine · Institutional Defense Clients & University A.I. Partners",
+        studioUrl: "https://bionicape.com/about/",
+        overview: "High-fidelity real-time simulation architectures delivered for Defense sector partners, integrating applied university A.I. research into Unreal Engine.",
+        problem: "Translating strict operational doctrine and external machine learning models into deterministic simulation states without degrading real-time 3D performance.",
+        execution: "Architected multi-agent behavior trees and mission pass/fail evaluation matrices, standardized the API bridge between university A.I. models and Unreal clients, and managed stakeholder milestone reviews under NDA.",
+        outcome: "Delivered 100% of contractual milestones on time, supporting multi-year institutional collaboration."
       },
       'modal-forged': {
         image: "assets/img/games/forged-kingdoms.jpg",
-        tag: "Master's Thesis (TFM) • Simulation & Economy",
-        title: "Forged Kingdoms — Immersive Profession Simulator & Economic Systems",
-        role: "Co-Author & Systems Designer • Universidad Europea (2024)",
+        meta: "MASTER'S THESIS (TFM) · UNITY C# · 2024",
+        title: "Forged Kingdoms — Immersive Profession Simulator & Economy",
+        role: "Co-Author & Systems Designer · Universidad Europea de Madrid (2024)",
+        scope: "Unity (C#, ScriptableObjects) · Empirical Core GEQ Playtesting (n=11)",
         itchUrl: "https://juanfri-16.itch.io/forged-kingdoms",
         thesisUrl: "assets/docs/TFM_Forjar_Realidades_Forged_Kingdoms.pdf",
-        overview: "A first-person medieval blacksmith simulation exploring how crafting mechanics, resource management and choices-matter customer interactions impact player immersion and economic progression.",
-        problem: "Designing an immersive crafting and trade system that feels tactile and consequential without overwhelming the player with menu clutter or breaking game balance.",
-        solution: "Built a 6-dimensional crafting framework (Grow et al.) with modular ScriptableObject recipe trees, physical anvil interactions and a diegetic cash register. Designed a dynamic market system with fluctuating customer profiles and social indicators (Risk/Danger, Satisfaction, Public Opinion).",
-        takeaway: "Empirically validated through Core Game Experience Questionnaires (GEQ) with high scores in Player Mastery (3.36/4) and Immersion (3.64/4), proving the viability of diegetic economic simulation."
+        overview: "First-person medieval blacksmith simulator investigating how tactile crafting and consequential customer economics affect player immersion and perceived economic progression.",
+        problem: "Building a deep crafting and shop-management loop without breaking immersion through dense menus or unbalancing the daily economy.",
+        execution: "Implemented a 6-dimension crafting framework (Grow et al.) using modular ScriptableObject recipe trees, physical anvil crafting, a diegetic cash register, and customer orders driving Risk, Satisfaction, and Public Opinion.",
+        outcome: "Empirically validated via Core Game Experience Questionnaires (GEQ, n=11), scoring 3.64/4 in Immersion and 3.36/4 in Player Mastery."
       },
       'modal-memorias': {
         image: "assets/img/games/memorias.jpg",
-        tag: "Bachelor's Thesis (TFG) • Grade: 9/10 (With Distinction)",
-        title: "Memorias — Clinical Representation of Alzheimer's Through Game Mechanics",
-        role: "Solo Designer, Narrative Lead & Researcher • Universidad Europea (2023)",
+        meta: "BACHELOR'S THESIS (TFG) · 9/10 DISTINCTION · 2023",
+        title: "Memorias — Representing Alzheimer's Through Game Mechanics",
+        role: "Solo Designer & Researcher · Universidad Europea de Madrid (2023)",
+        scope: "Unity (C#, Cinemachine, Inky) · 4-Act Narrative Vertical Slice",
         itchUrl: "https://juanfri-16.itch.io/memorias",
         thesisUrl: "assets/docs/TFG_Memorias_Alzheimer_Ramirez_Aguilera.pdf",
-        overview: "A narrative walking experience set in a modular recreation of Loja (Granada), examining how game mechanics and spatial design can communicate neurodegenerative symptoms to players.",
-        problem: "Translating authentic clinical symptoms of Alzheimer's (memory loss, object impermanence, temporal disorientation, Capgras syndrome) into gameplay without alienating or frustrating the player.",
-        solution: "Structured a 4-day progression using an isometric camera, non-Euclidean urban level distortions (expanding streets, disappearing doors), diegetic calendar jumps and a smartphone interface reflecting cognitive decay.",
-        takeaway: "Awarded a Grade of 9/10 (With Distinction / Sobresaliente). Served as the foundational research framework that inspired subsequent commercial narrative projects."
-      },
-      'modal-godson': {
-        image: "assets/img/games/the-godson.png",
-        tag: "Action • Tactical Level Design",
-        title: "The Godson — AI Pathing, Cover Spacing & Combat Flow",
-        role: "Level & Narrative Designer • Universidad Europea (Proyectos III, 2021)",
-        itchUrl: "https://juanfri-16.itch.io/the-godson",
-        overview: "A top-down tactical action title set in 1920s mob territory, built around methodical stealth, weapon discovery and dynamic combat arena flow.",
-        problem: "Balancing line-of-sight detection and hostile mobster patrols to prevent blind-spot frustration while maintaining high tactical tension.",
-        solution: "Engineered patrol route timings, enemy cone visions, cover geometries and item drop distributions. Authored comprehensive GDDs defining weapon behaviors, encounter spaces and player objectives.",
-        takeaway: "Successfully delivered an engaging vertical slice with positive peer playtesting, validating stealth encounter geometries and clear objective readability."
+        overview: "Isometric narrative walking experience set in a modular 1:1 recreation of Loja (Granada), translating neurodegenerative symptoms directly into spatial and interactive rules.",
+        problem: "Expressing clinical Alzheimer's symptoms—memory lapses, object impermanence, temporal disorientation, and Capgras syndrome—through gameplay rather than exposition.",
+        execution: "Built a 4-day progression featuring non-Euclidean street extensions, diegetic calendar leaps, a smartphone messaging/call interface, and multi-branch NPC dialogue scripted in Inky and C#.",
+        outcome: "Awarded 9/10 (With Distinction / Sobresaliente) and laid the research foundation for the later Madrid Grant-funded commercial project Oblivio."
       },
       'modal-tapas': {
         image: "assets/img/games/tapas-de-museo.jpg",
-        tag: "Game Jam • 4th Place Award",
+        meta: "GAME JAM · 4TH PLACE · UNITY 48H · 2022",
         title: "Tapas de Museo — Infinite Treadmill Procedural Generator",
-        role: "Level Designer & Unity Programmer • Neon Game Jam (2022)",
+        role: "Level Designer & Unity Programmer · Neon Game Jam (2022)",
+        scope: "Unity (C#) · 48-Hour Prototype",
         itchUrl: "https://juanfri-16.itch.io/tapas-de-museo",
-        overview: "A fast-paced 48-hour Game Jam entry developed in Unity, tasking players with investigating Madrid's Prado Museum while dodging obstacles along an endless procedural track.",
-        problem: "Generating continuous, seamless procedural track segments in 48 hours without causing memory leaks, frame drops or tile overlapping.",
-        solution: "Engineered an infinite treadmill recycling algorithm: road segments passed by the player are dynamically pooled, despawned and re-instantiated at the furthest visible horizon with randomized obstacle and collectible offsets.",
-        takeaway: "Achieved 4th place overall at the Neon Game Jam 2022 (UEM), showcasing rapid prototyping speed and clean procedural algorithm design."
+        overview: "48-hour Unity jam prototype combining Madrid's Prado Museum detective themes with endless procedural runner mechanics.",
+        problem: "Generating continuous procedural track segments in 48 hours without memory leaks, frame drops, or overlapping obstacles.",
+        execution: "Engineered a treadmill recycling pool that despawns passed road modules and repositions them at the furthest visible horizon with randomized obstacle and collectible offsets.",
+        outcome: "Placed 4th overall at Universidad Europea Neon Game Jam 2022."
+      },
+      'modal-godson': {
+        image: "assets/img/games/the-godson.png",
+        meta: "UNIVERSITY PROJECT (2ND YEAR) · LEVEL DESIGN · 2021",
+        title: "The Godson — AI Pathing, Cover Spacing & Combat Flow",
+        role: "Level & Narrative Designer · Proyectos III, UEM (2021)",
+        scope: "Top-Down Stealth Action · Vertical Slice",
+        itchUrl: "https://juanfri-16.itch.io/the-godson",
+        overview: "Top-down stealth-action vertical slice set in 1920s mob territory focused on enemy routing, cover spacing, and encounter pacing.",
+        problem: "Balancing line-of-sight detection cones and enemy patrols to keep stealth tense without blind-spot frustration.",
+        execution: "Tuned patrol timings, detection geometry, cover placement, weapon pickup pacing, and arena triggers alongside complete core mechanics documentation.",
+        outcome: "Delivered a playable vertical slice validated in peer playtesting for clear objective readability and stealth pacing."
       }
     };
 
@@ -1365,57 +1036,61 @@
       const d = modalData[id];
       if (!d) return;
 
-      let imgHtml = d.image ? `
-        <div class="relative w-full aspect-[460/180] rounded-xl overflow-hidden mb-5 border border-[var(--border)] bg-[var(--bg-secondary)]">
+      const imgHtml = d.image ? `
+        <div class="w-full aspect-[460/215] rounded-lg overflow-hidden mb-5 border border-[var(--border)] bg-[var(--bg-subtle)]">
           <img src="${d.image}" alt="${d.title}" class="w-full h-full object-cover">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
         </div>
       ` : '';
 
       let linksHtml = '';
-      if (d.steamUrl) linksHtml += `<a href="${d.steamUrl}" target="_blank" class="store-badge"><span>🎮 Steam Store</span></a>`;
-      if (d.epicUrl) linksHtml += `<a href="${d.epicUrl}" target="_blank" class="store-badge"><span>⚡ Epic Games</span></a>`;
-      if (d.itchUrl) linksHtml += `<a href="${d.itchUrl}" target="_blank" class="store-badge"><span>🎮 Play on itch.io</span></a>`;
-      if (d.thesisUrl) linksHtml += `<a href="${d.thesisUrl}" target="_blank" download class="store-badge"><span>📄 Download Thesis (PDF)</span></a>`;
-      if (d.studioUrl) linksHtml += `<a href="${d.studioUrl}" target="_blank" class="store-badge"><span>🌐 Studio Page</span></a>`;
+      if (d.steamUrl) linksHtml += `<a href="${d.steamUrl}" target="_blank" class="px-3 py-1.5 rounded-md btn-outline text-xs font-medium">Steam Store ↗</a>`;
+      if (d.epicUrl) linksHtml += `<a href="${d.epicUrl}" target="_blank" class="px-3 py-1.5 rounded-md btn-outline text-xs font-medium">Epic Games ↗</a>`;
+      if (d.itchUrl) linksHtml += `<a href="${d.itchUrl}" target="_blank" class="px-3 py-1.5 rounded-md btn-outline text-xs font-medium">Play on itch.io ↗</a>`;
+      if (d.thesisUrl) linksHtml += `<a href="${d.thesisUrl}" target="_blank" download class="px-3 py-1.5 rounded-md btn-primary text-xs font-medium">Download Thesis (PDF) ↓</a>`;
+      if (d.studioUrl) linksHtml += `<a href="${d.studioUrl}" target="_blank" class="px-3 py-1.5 rounded-md btn-outline text-xs font-medium">Studio Page ↗</a>`;
 
-      let grantHtml = d.grant ? `<div class="mb-4 p-2.5 rounded-lg badge-grant text-xs font-semibold flex items-center gap-1.5">🏆 ${d.grant}</div>` : '';
+      const grantHtml = d.grant ? `
+        <div class="mb-5 px-3.5 py-2.5 rounded-md text-xs font-medium border" style="background-color: var(--gold-tint); border-color: var(--gold-border); color: var(--gold);">
+          ${d.grant}
+        </div>
+      ` : '';
 
       document.getElementById('modal-content').innerHTML = `
         ${imgHtml}
-        <span class="text-xs font-bold text-orange-600 dark:text-orange-400 uppercase tracking-widest">${d.tag}</span>
-        <h2 class="text-2xl font-black text-[var(--text-primary)] tracking-tight mt-1 mb-1">${d.title}</h2>
-        <p class="text-xs font-medium text-[var(--text-secondary)] mb-4">${d.role}</p>
+        <p class="font-mono-meta text-[11px] text-[var(--accent)] uppercase tracking-wider">${d.meta}</p>
+        <h2 class="text-2xl font-extrabold text-[var(--text-primary)] tracking-tight mt-1">${d.title}</h2>
+        <p class="text-xs font-medium text-[var(--text-secondary)] mt-1">${d.role}</p>
+        <p class="font-mono-meta text-[11px] text-[var(--text-tertiary)] mt-1 mb-5">${d.scope}</p>
 
         ${grantHtml}
 
-        <div class="p-3.5 bg-[var(--bg-secondary)] rounded-xl border border-[var(--border)] mb-6 text-xs text-[var(--text-secondary)] italic leading-relaxed">
-          "${d.overview}"
+        <p class="text-sm text-[var(--text-primary)] leading-relaxed pb-5 mb-5 border-b border-[var(--border)]">
+          ${d.overview}
+        </p>
+
+        <div class="space-y-5 text-[13.5px] leading-relaxed">
+          <div>
+            <h4 class="font-mono-meta text-[11px] uppercase tracking-wider text-[var(--text-tertiary)] mb-1.5">Challenge &amp; Constraints</h4>
+            <p class="text-[var(--text-secondary)]">${d.problem}</p>
+          </div>
+
+          <div>
+            <h4 class="font-mono-meta text-[11px] uppercase tracking-wider text-[var(--text-tertiary)] mb-1.5">Execution &amp; Ownership</h4>
+            <p class="text-[var(--text-secondary)]">${d.execution}</p>
+          </div>
+
+          <div class="p-4 rounded-lg border border-[var(--border)]" style="background-color: var(--bg-subtle); border-left: 3px solid var(--gold);">
+            <h4 class="font-mono-meta text-[11px] uppercase tracking-wider text-[var(--gold)] mb-1.5">Outcome</h4>
+            <p class="text-[var(--text-primary)] font-medium">${d.outcome}</p>
+          </div>
         </div>
 
-        <div class="space-y-4 text-sm">
-          <div class="bg-[var(--bg-secondary)] p-4 rounded-xl border border-[var(--border)]">
-            <h4 class="font-bold text-xs uppercase tracking-wider mb-1 text-red-600 dark:text-red-400">1. The Design Challenge</h4>
-            <p class="text-xs leading-relaxed text-[var(--text-secondary)]">${d.problem}</p>
-          </div>
-
-          <div class="bg-[var(--bg-secondary)] p-4 rounded-xl border border-[var(--border)]">
-            <h4 class="font-bold text-xs uppercase tracking-wider mb-1 text-emerald-600 dark:text-emerald-400">2. The Design Solution & Mechanics</h4>
-            <p class="text-xs leading-relaxed text-[var(--text-secondary)]">${d.solution}</p>
-          </div>
-
-          <div class="bg-[var(--bg-secondary)] p-4 rounded-xl border border-[var(--border)]">
-            <h4 class="font-bold text-xs uppercase tracking-wider mb-1 text-orange-600 dark:text-orange-400">3. Verified Outcome & Impact</h4>
-            <p class="text-xs leading-relaxed text-[var(--text-secondary)]">${d.takeaway}</p>
-          </div>
-        </div>
-
-        <div class="mt-6 pt-4 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3">
+        <div class="mt-6 pt-5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap gap-2">
             ${linksHtml}
           </div>
-          <button onclick="closeModal()" class="px-5 py-2 rounded-xl theme-btn-secondary text-xs font-bold transition-colors">
-            Close Case Study
+          <button type="button" onclick="closeModal()" class="px-4 py-1.5 rounded-md btn-outline text-xs font-semibold">
+            Close
           </button>
         </div>
       `;
@@ -1429,18 +1104,43 @@
     }
 
     function handleModalBackdropClick(e) {
-      if (e.target.id === 'case-study-modal') {
-        closeModal();
-      }
+      if (e.target.id === 'case-study-modal') closeModal();
     }
 
     document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
-        closeModal();
-      }
+      if (e.key === 'Escape') closeModal();
     });
 
-    // Theme toggle logic
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      menu.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+    }
+
+    function copyEmail() {
+      const btn = document.getElementById('copy-email-btn');
+      navigator.clipboard.writeText('juanfran.ragui@gmail.com').then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
+      });
+    }
+
     function toggleTheme() {
       const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
       const newTheme = currentTheme === 'light' ? 'dark' : 'light';
@@ -1463,7 +1163,6 @@
       }
     }
 
-    // Initialize icons on DOM content loaded
     document.addEventListener('DOMContentLoaded', function() {
       const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
       updateThemeIcon(currentTheme);
