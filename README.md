@@ -3,7 +3,7 @@
 **Game Designer & Product Manager**  
 Málaga, Spain — Open to Remote & Relocation
 
-[Portfolio](https://srjuanfri.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera) · [Game Design CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf) · [Production CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf)
+[Portfolio](https://srjuanfri.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-francisco-ram%C3%ADrez-aguilera) · [Game Design CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_D.pdf) · [Production CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_P.pdf) · [Tech & Simulation CV (PDF)](https://srjuanfri.github.io/assets/cv/RamirezAguilera_JuanFrancisco_EnglishCV_Tech_Sim.pdf)
 
 ---
 
